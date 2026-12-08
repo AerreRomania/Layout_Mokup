@@ -67,6 +67,61 @@
   font-weight: inherit;
   text-decoration: none;
 }
+.index-list a span.must-title {
+  position: relative;
+  display: block;
+  margin: 0;
+  padding: 0.16rem 0.4rem 0.22rem;
+  border: 1px solid #d40000;
+  border-radius: 4px;
+  background: transparent;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+}
+.index-list a span.must-title > span.must-name {
+  display: block;
+  margin: 0;
+  padding: 0 4.6rem 0 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font-size: 1rem;
+  font-weight: 650;
+  line-height: 1.2;
+}
+.index-list a span.must-title > span.must-count {
+  display: block;
+  margin: 0.2rem 0 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 450;
+  line-height: 1.25;
+}
+.index-list a span.must-title > span.must-label {
+  position: absolute;
+  top: 0.12rem;
+  right: 0.32rem;
+  display: block;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #d40000;
+  font-size: 0.58rem;
+  font-weight: 800;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+.bulgaria-index .index-list > a:has(.must-title),
+.egypt-list > li:has(.must-title) {
+  height: auto;
+  min-height: 4.686rem;
+}
 @media (max-width: 430px) {
   .index-split {
     flex-direction: column;
@@ -91,13 +146,13 @@
 <section class="bulgaria-index">
   <h1>Layout Emiroglio Bulgaria</h1>
   <p>Open a department to see the production flow and the counting station at the end of the lines.</p>
-  <nav class="index-list"><a href="tessitura.html">Tessitura Emiroglio Bulgaria<span>8 lines × 10 machines, 80 machines in four squadre</span></a><a href="rimaglio.html">Rimaglio Emiroglio Bulgaria<span>4 lines × 10 linking machines, one counting station</span></a><a href="confezione-sartoria.html">Confezione Emiroglio Bulgaria<span>5 lines × 10 machines, stations between lines 1–2 and 4–5</span></a><span>Sartoria Emiroglio Bulgaria</span><a href="lavanderia.html">Lavanderia Emiroglio Bulgaria<span>1 line × 3 laundry machines, one counting station</span></a><a href="stirreria.html">Piego</a></nav>
+  <nav class="index-list"><a href="tessitura.html">Tessitura Emiroglio Bulgaria<span>8 lines × 10 machines, 80 machines in four squadre</span></a><a href="rimaglio.html"><span class="must-title"><span class="must-name">Rimaglio Emiroglio Bulgaria</span><span class="must-label">Must install</span><span class="must-count">4 lines × 10 linking machines, one counting station</span></span></a><a href="confezione-sartoria.html"><span class="must-title"><span class="must-name">Confezione Emiroglio Bulgaria</span><span class="must-label">Must install</span><span class="must-count">5 lines × 10 machines, stations between lines 1–2 and 4–5</span></span></a><span>Sartoria Emiroglio Bulgaria</span><a href="lavanderia.html"><span class="must-title"><span class="must-name">Lavanderia Emiroglio Bulgaria</span><span class="must-label">Must install</span><span class="must-count">1 line × 3 laundry machines, one counting station</span></span></a><a href="stirreria.html"><span class="must-title"><span class="must-name">Piego</span><span class="must-label">Must install</span><span class="must-count">Piego 1, Piego 2, Piego 3, Piego 4, Piego 5, Piego 6</span></span></a></nav>
 </section>
 <section class="egypt-index" aria-label="Layout Emiroglio Egypt">
   <h2>Layout Emiroglio Egypt</h2>
   <p>Open a department to see the production flow and counting station at the end of the lines like you did for Bulgaria.</p>
   <ul class="index-list egypt-list">
-    <li><a href="tessitura-egypt.html">Tessitura Emiroglio Egypt<span>4 lines × 14 machines, 56 machines</span></a></li>
+    <li><a href="tessitura-egypt.html"><span class="must-title"><span class="must-name">Tessitura Emiroglio Egypt</span><span class="must-label">Must install</span><span class="must-count">4 lines × 14 machines, 56 machines</span></span></a></li>
     <li>Confezione Emiroglio Egypt</li>
     <li>Sartoria Emiroglio Egypt</li>
     <li>Lavanderia Emiroglio Egypt</li>

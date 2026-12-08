@@ -7,6 +7,7 @@
 <link rel="stylesheet" href="styles.css">
 <style>
 .rimaglio-page .rim-station {
+  position: relative;
   width: 11rem;
   height: 11rem;
   justify-content: center;
@@ -15,14 +16,23 @@
   overflow: hidden;
   background: #fff;
   background-image: none;
-  border-color: #d40000;
+  border: 3px solid #d40000;
   box-shadow: none;
 }
 .rimaglio-page .rim-station .badge {
+  position: absolute;
+  top: 0.22rem;
+  right: 0.32rem;
+  z-index: 1;
   margin: 0;
-  font-size: 0.58rem;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
   background: transparent;
   color: #d40000;
+  font-size: 0.58rem;
+  line-height: 1.1;
+  white-space: nowrap;
 }
 .rimaglio-page .rim-station h2 {
   font-size: 0.78rem;
