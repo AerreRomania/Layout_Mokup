@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Layout Emiroglio Bulgaria</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+.index-split {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.4rem;
+  padding: 1.1rem 1.4rem 0;
+}
+.bulgaria-index,
+.egypt-index {
+  flex: 0 1 40rem;
+  min-width: 0;
+}
+.bulgaria-index h1,
+.egypt-index h2 {
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.bulgaria-index p,
+.egypt-index p {
+  margin: 0.2rem 0 0;
+  color: var(--muted);
+}
+.bulgaria-index .index-list,
+.egypt-index .index-list {
+  padding-left: 0;
+  padding-right: 0;
+  gap: 0.8rem;
+}
+.egypt-list {
+  list-style: none;
+  margin: 0;
+}
+.bulgaria-index .index-list > a,
+.bulgaria-index .index-list > span,
+.egypt-list > li {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  height: 4.686rem;
+  padding: 0.9rem 1rem;
+  margin: 0;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  text-decoration: none;
+  color: var(--ink);
+  font-weight: 650;
+}
+.egypt-list > li > a {
+  display: block;
+  height: auto;
+  padding: 0;
+  margin: 0;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  color: inherit;
+  font-weight: inherit;
+  text-decoration: none;
+}
+@media (max-width: 430px) {
+  .index-split {
+    flex-direction: column;
+    gap: 1.6rem;
+  }
+  .bulgaria-index,
+  .egypt-index {
+    flex: 1 1 auto;
+    width: 100%;
+  }
+  .bulgaria-index .index-list > a,
+  .bulgaria-index .index-list > span,
+  .egypt-list > li {
+    height: auto;
+    min-height: 4.686rem;
+  }
+}
+</style>
+</head>
+<body>
+<div class="index-split">
+<section class="bulgaria-index">
+  <h1>Layout Emiroglio Bulgaria</h1>
+  <p>Open a department to see the production flow and the counting station at the end of the lines.</p>
+  <nav class="index-list"><a href="tessitura.html">Tessitura Emiroglio Bulgaria<span>8 lines × 10 machines, 80 machines in four squadre</span></a><a href="rimaglio.html">Rimaglio Emiroglio Bulgaria<span>4 lines × 10 linking machines, one counting station</span></a><a href="confezione-sartoria.html">Confezione Emiroglio Bulgaria<span>5 lines × 10 machines, stations between lines 1–2 and 4–5</span></a><span>Sartoria Emiroglio Bulgaria</span><a href="lavanderia.html">Lavanderia Emiroglio Bulgaria<span>1 line × 3 laundry machines, one counting station</span></a><a href="stirreria.html">Piego</a></nav>
+</section>
+<section class="egypt-index" aria-label="Layout Emiroglio Egypt">
+  <h2>Layout Emiroglio Egypt</h2>
+  <p>Open a department to see the production flow and counting station at the end of the lines like you did for Bulgaria.</p>
+  <ul class="index-list egypt-list">
+    <li><a href="tessitura-egypt.html">Tessitura Emiroglio Egypt<span>4 lines × 14 machines, 56 machines</span></a></li>
+    <li>Confezione Emiroglio Egypt</li>
+    <li>Sartoria Emiroglio Egypt</li>
+    <li>Lavanderia Emiroglio Egypt</li>
+    <li>Stirreria Emiroglio Egypt</li>
+  </ul>
+</section>
+</div>
+</body>
+</html>

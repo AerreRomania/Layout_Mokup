@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piego</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+.stirreria-page .page-head {
+  align-items: flex-start;
+}
+.stirreria-page .page-back {
+  display: block;
+  margin-top: 0.35rem;
+}
+.stirreria-page .sti-board {
+  width: min(96vw, 92rem);
+  margin: 0 auto 1.6rem;
+  padding: 1.4rem 1.2rem;
+  background: #e7efe9;
+  border-radius: 16px;
+  overflow-x: auto;
+}
+.stirreria-page .sti-row {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+.stirreria-page .sti-slot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+}
+.stirreria-page .sti-label {
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--accent);
+}
+.stirreria-page .sti-rect {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.15rem;
+  width: 7.2rem;
+  height: 5.4rem;
+  margin: 0;
+  padding: 0.28rem 0.2rem;
+  background: #ffe14a;
+  border: 3px solid #d40000;
+  border-radius: 0;
+  overflow: hidden;
+}
+.stirreria-page .sti-rect .badge {
+  margin: 0;
+  font-size: 0.58rem;
+  background: transparent;
+  color: #d40000;
+}
+.stirreria-page .sti-icons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+}
+.stirreria-page .sti-rect svg {
+  display: block;
+  width: 2.1rem;
+  height: 2.1rem;
+}
+.stirreria-page .sti-join {
+  flex: 0 0 0.45rem;
+  height: 2px;
+  background: #3d5c4c;
+}
+@media (max-width: 430px) {
+  .stirreria-page .sti-row {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    justify-content: center;
+    gap: 1rem 1.25rem;
+  }
+  .stirreria-page .sti-rect {
+    width: 8.6rem;
+    height: 6.4rem;
+  }
+  .stirreria-page .sti-rect svg {
+    width: 2.45rem;
+    height: 2.45rem;
+  }
+  .stirreria-page .sti-rect .badge {
+    font-size: 0.7rem;
+  }
+  .stirreria-page .sti-label {
+    font-size: 1rem;
+  }
+}
+@media (max-width: 390px) {
+  .stirreria-page .sti-row {
+    grid-template-columns: 1fr;
+  }
+  .stirreria-page .sti-rect {
+    width: min(16rem, 100%);
+    height: 6.8rem;
+  }
+}
+</style>
+</head>
+<body class="stirreria-page">
+<header class="top page-head">
+  <div>
+    <h1>Piego</h1>
+    <a class="page-back" href="index.html">Back</a>
+  </div>
+  <a href="index.html">All departments</a>
+</header>
+<section class="sti-board" aria-label="Piego">
+  <div class="sti-row">
+    <div class="sti-slot"><p class="sti-label">Piego 1</p><article class="sti-rect" aria-label="Piego 1"><p class="badge">Must install</p><div class="sti-icons"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="4" width="32" height="56" rx="4" fill="#1f4d3a"/><rect x="20" y="10" width="24" height="36" fill="#e7efe9"/><circle cx="32" cy="53" r="2.2" fill="#e7efe9"/></svg><span class="sti-join" aria-hidden="true"></span><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="8" width="46" height="18" rx="3" fill="#1f4d3a"/><rect x="8" y="12" width="24" height="10" fill="#e7efe9"/><path d="M10 15h5M17 15h2M21 15h7" stroke="#3d5c4c" stroke-width="1.6"/><path d="M22 26h12l8 30H28z" fill="#3d5c4c"/></svg></div></article></div>
+    <div class="sti-slot"><p class="sti-label">Piego 2</p><article class="sti-rect" aria-label="Piego 2"><p class="badge">Must install</p><div class="sti-icons"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="4" width="32" height="56" rx="4" fill="#1f4d3a"/><rect x="20" y="10" width="24" height="36" fill="#e7efe9"/><circle cx="32" cy="53" r="2.2" fill="#e7efe9"/></svg><span class="sti-join" aria-hidden="true"></span><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="8" width="46" height="18" rx="3" fill="#1f4d3a"/><rect x="8" y="12" width="24" height="10" fill="#e7efe9"/><path d="M10 15h5M17 15h2M21 15h7" stroke="#3d5c4c" stroke-width="1.6"/><path d="M22 26h12l8 30H28z" fill="#3d5c4c"/></svg></div></article></div>
+    <div class="sti-slot"><p class="sti-label">Piego 3</p><article class="sti-rect" aria-label="Piego 3"><p class="badge">Must install</p><div class="sti-icons"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="4" width="32" height="56" rx="4" fill="#1f4d3a"/><rect x="20" y="10" width="24" height="36" fill="#e7efe9"/><circle cx="32" cy="53" r="2.2" fill="#e7efe9"/></svg><span class="sti-join" aria-hidden="true"></span><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="8" width="46" height="18" rx="3" fill="#1f4d3a"/><rect x="8" y="12" width="24" height="10" fill="#e7efe9"/><path d="M10 15h5M17 15h2M21 15h7" stroke="#3d5c4c" stroke-width="1.6"/><path d="M22 26h12l8 30H28z" fill="#3d5c4c"/></svg></div></article></div>
+    <div class="sti-slot"><p class="sti-label">Piego 4</p><article class="sti-rect" aria-label="Piego 4"><p class="badge">Must install</p><div class="sti-icons"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="4" width="32" height="56" rx="4" fill="#1f4d3a"/><rect x="20" y="10" width="24" height="36" fill="#e7efe9"/><circle cx="32" cy="53" r="2.2" fill="#e7efe9"/></svg><span class="sti-join" aria-hidden="true"></span><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="8" width="46" height="18" rx="3" fill="#1f4d3a"/><rect x="8" y="12" width="24" height="10" fill="#e7efe9"/><path d="M10 15h5M17 15h2M21 15h7" stroke="#3d5c4c" stroke-width="1.6"/><path d="M22 26h12l8 30H28z" fill="#3d5c4c"/></svg></div></article></div>
+    <div class="sti-slot"><p class="sti-label">Piego 5</p><article class="sti-rect" aria-label="Piego 5"><p class="badge">Must install</p><div class="sti-icons"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="4" width="32" height="56" rx="4" fill="#1f4d3a"/><rect x="20" y="10" width="24" height="36" fill="#e7efe9"/><circle cx="32" cy="53" r="2.2" fill="#e7efe9"/></svg><span class="sti-join" aria-hidden="true"></span><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="8" width="46" height="18" rx="3" fill="#1f4d3a"/><rect x="8" y="12" width="24" height="10" fill="#e7efe9"/><path d="M10 15h5M17 15h2M21 15h7" stroke="#3d5c4c" stroke-width="1.6"/><path d="M22 26h12l8 30H28z" fill="#3d5c4c"/></svg></div></article></div>
+    <div class="sti-slot"><p class="sti-label">Piego 6</p><article class="sti-rect" aria-label="Piego 6"><p class="badge">Must install</p><div class="sti-icons"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="4" width="32" height="56" rx="4" fill="#1f4d3a"/><rect x="20" y="10" width="24" height="36" fill="#e7efe9"/><circle cx="32" cy="53" r="2.2" fill="#e7efe9"/></svg><span class="sti-join" aria-hidden="true"></span><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="8" width="46" height="18" rx="3" fill="#1f4d3a"/><rect x="8" y="12" width="24" height="10" fill="#e7efe9"/><path d="M10 15h5M17 15h2M21 15h7" stroke="#3d5c4c" stroke-width="1.6"/><path d="M22 26h12l8 30H28z" fill="#3d5c4c"/></svg></div></article></div>
+  </div>
+</section>
+</body>
+</html>

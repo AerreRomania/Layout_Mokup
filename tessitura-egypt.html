@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tessitura Emiroglio Egypt</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+.egypt-tessitura .egy-head {
+  align-items: flex-start;
+}
+.egypt-tessitura .egy-title {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+}
+.egypt-tessitura .egy-back {
+  flex: 0 0 auto;
+}
+@media (max-width: 430px) {
+  .egypt-tessitura .egy-page {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+  .egypt-tessitura .egy-grid {
+    grid-template-columns: max-content;
+  }
+  .egypt-tessitura .egy-board {
+    overflow-x: auto;
+    max-width: 100%;
+  }
+}
+.egypt-tessitura .egy-page {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 1.6rem;
+  width: max-content;
+  max-width: 100%;
+  margin: 0 auto 1.6rem;
+  overflow: visible;
+}
+.egypt-tessitura .egy-board {
+  width: max-content;
+  margin: 0;
+  padding: 1rem 1.2rem 1.4rem;
+  background: #e7efe9;
+  border-radius: 16px;
+  overflow: visible;
+}
+.egypt-tessitura .egy-grid {
+  display: grid;
+  grid-template-columns: max-content max-content;
+  gap: 1.2rem 1.6rem;
+  justify-content: center;
+}
+.egypt-tessitura .egy-squadra:last-child > h2 {
+  text-align: right;
+}
+.egypt-tessitura .egy-hardware {
+  margin: 0.2rem 0 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  color: var(--ink);
+  overflow: visible;
+}
+.egypt-tessitura .egy-hardware-title {
+  margin: 0 0 0.55rem;
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+.egypt-tessitura .egy-hardware p,
+.egypt-tessitura .egy-hardware li {
+  margin: 0 0 0.35rem;
+  font-size: 0.92rem;
+  line-height: 1.35;
+}
+.egypt-tessitura .egy-hardware .egy-hardware-total {
+  margin-top: 0.45rem;
+  font-weight: 750;
+  color: var(--ink);
+}
+.egypt-tessitura .egy-hardware .egy-hardware-bold {
+  font-weight: 750;
+}
+.egypt-tessitura .egy-hardware ul {
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+  border: 0;
+  background: none;
+}
+.egypt-tessitura .egy-squadra h2 {
+  margin: 0 0 0.55rem;
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+.egypt-tessitura .egy-linea {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0;
+}
+.egypt-tessitura .egy-linea + .egy-linea {
+  margin-top: 1.35rem;
+}
+.egypt-tessitura .egy-linea-label {
+  flex: 0 0 4.2rem;
+  margin: 0;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  color: var(--accent);
+}
+.egypt-tessitura .egy-body {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+.egypt-tessitura .egy-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+.egypt-tessitura .egy-row {
+  display: grid;
+  grid-template-columns: repeat(7, 2.7rem);
+  gap: 0.35rem;
+  align-items: start;
+}
+.egypt-tessitura .egy-slot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.1rem;
+}
+.egypt-tessitura .egy-machine {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.7rem;
+  height: 2.7rem;
+  margin: 0;
+  padding: 0.15rem;
+  background: #ffe14a;
+  border: 1px solid #b7c7be;
+  border-radius: 0;
+}
+.egypt-tessitura .egy-machine svg {
+  width: 2.1rem;
+  height: 2.1rem;
+}
+.egypt-tessitura .egy-num {
+  font-size: 0.62rem;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+}
+.egypt-tessitura .egy-station {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.28rem;
+  width: 11rem;
+  height: 11rem;
+  margin: 0;
+  padding: 0.45rem 0.5rem;
+  overflow: hidden;
+  text-align: center;
+  background: #fff;
+  background-image: none;
+  color: var(--station-ink);
+  border: 3px solid #d40000;
+  border-radius: 14px;
+  box-shadow: none;
+  flex: 0 0 11rem;
+}
+.egypt-tessitura .egy-station .badge {
+  margin: 0;
+  font-size: 0.58rem;
+  background: transparent;
+  color: #d40000;
+}
+.egypt-tessitura .egy-station h3 {
+  margin: 0;
+  font-size: 0.78rem;
+  font-weight: 750;
+}
+.egypt-tessitura .egy-list {
+  margin: 0;
+  padding: 0 0 0 0.95rem;
+  text-align: left;
+  font-size: 0.52rem;
+  line-height: 1.25;
+}
+.egypt-tessitura .egy-icons {
+  display: flex;
+  justify-content: center;
+  gap: 0.12rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.egypt-tessitura .egy-icons li { width: 2rem; }
+.egypt-tessitura .egy-icons svg {
+  width: 1.55rem;
+  height: 1.55rem;
+}
+</style>
+</head>
+<body class="egypt-tessitura">
+<header class="top egy-head">
+  <div class="egy-title">
+    <h1>Tessitura Emiroglio Egypt</h1>
+    <a class="egy-back" href="index.html">Back</a>
+  </div>
+  <a href="index.html">All departments</a>
+</header>
+<div class="egy-page">
+<section class="egy-board" aria-label="Tessitura Egypt production flow">
+  <div class="egy-grid">
+    <section class="egy-squadra"><h2>Squadra 1</h2><div class="egy-linea"><p class="egy-linea-label">LINEA 1</p><div class="egy-body"><div class="egy-stack"><div class="egy-row"><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0001</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0002</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0003</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0004</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0005</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0006</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0007</span></div></div><div class="egy-row"><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0008</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0009</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0010</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0011</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0012</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0013</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0014</span></div></div></div><header class="egy-station" aria-label="Counting station">
+    <div>
+      <p class="badge">Must install</p>
+      <h3>Counting station</h3>
+      <ul class="egy-list">
+        <li>all-in-one computer</li>
+        <li>barcode reader</li>
+        <li>weighting scale</li>
+        <li>barcode printer</li>
+      </ul>
+    </div>
+    <ul class="egy-icons">
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="8" width="36" height="26" rx="3" fill="#6a3b00"/><rect x="10" y="12" width="28" height="16" rx="1" fill="#fff4d6"/><rect x="20" y="34" width="8" height="6" fill="#8a4e10"/><rect x="12" y="40" width="24" height="4" rx="1" fill="#6a3b00"/><rect x="46" y="36" width="10" height="16" rx="5" fill="#8a4e10"/><path d="M51 36v8" stroke="#fff4d6" stroke-width="1.5"/><path d="M36 42h10" fill="none" stroke="#6a3b00" stroke-width="2" stroke-linecap="round"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="18" width="28" height="18" rx="3" fill="#6a3b00"/><path d="M36 24h12l6 6v10H36z" fill="#8a4e10"/><path d="M14 42v8M22 42v8M30 42v8" stroke="#6a3b00" stroke-width="3" stroke-linecap="round"/><path d="M18 24h4M24 24h2M28 24h3" stroke="#fff4d6" stroke-width="2"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="40" width="44" height="8" rx="2" fill="#6a3b00"/><rect x="28" y="22" width="8" height="18" fill="#8a4e10"/><ellipse cx="32" cy="20" rx="16" ry="6" fill="#6a3b00"/><circle cx="32" cy="20" r="3" fill="#fff4d6"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="14" width="44" height="28" rx="3" fill="#6a3b00"/><rect x="16" y="34" width="32" height="16" fill="#fff4d6"/><path d="M20 40h3M25 40h2M29 40h4M35 40h2M39 40h5M20 46h6M28 46h3M33 46h8" stroke="#6a3b00" stroke-width="2"/></svg></li>
+    </ul>
+  </header></div></div><div class="egy-linea"><p class="egy-linea-label">LINEA 2</p><div class="egy-body"><div class="egy-stack"><div class="egy-row"><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0015</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0016</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0017</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0018</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0019</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0020</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0021</span></div></div><div class="egy-row"><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0022</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0023</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0024</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0025</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0026</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0027</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0028</span></div></div></div><header class="egy-station" aria-label="Counting station">
+    <div>
+      <p class="badge">Must install</p>
+      <h3>Counting station</h3>
+      <ul class="egy-list">
+        <li>all-in-one computer</li>
+        <li>barcode reader</li>
+        <li>weighting scale</li>
+        <li>barcode printer</li>
+      </ul>
+    </div>
+    <ul class="egy-icons">
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="8" width="36" height="26" rx="3" fill="#6a3b00"/><rect x="10" y="12" width="28" height="16" rx="1" fill="#fff4d6"/><rect x="20" y="34" width="8" height="6" fill="#8a4e10"/><rect x="12" y="40" width="24" height="4" rx="1" fill="#6a3b00"/><rect x="46" y="36" width="10" height="16" rx="5" fill="#8a4e10"/><path d="M51 36v8" stroke="#fff4d6" stroke-width="1.5"/><path d="M36 42h10" fill="none" stroke="#6a3b00" stroke-width="2" stroke-linecap="round"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="18" width="28" height="18" rx="3" fill="#6a3b00"/><path d="M36 24h12l6 6v10H36z" fill="#8a4e10"/><path d="M14 42v8M22 42v8M30 42v8" stroke="#6a3b00" stroke-width="3" stroke-linecap="round"/><path d="M18 24h4M24 24h2M28 24h3" stroke="#fff4d6" stroke-width="2"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="40" width="44" height="8" rx="2" fill="#6a3b00"/><rect x="28" y="22" width="8" height="18" fill="#8a4e10"/><ellipse cx="32" cy="20" rx="16" ry="6" fill="#6a3b00"/><circle cx="32" cy="20" r="3" fill="#fff4d6"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="14" width="44" height="28" rx="3" fill="#6a3b00"/><rect x="16" y="34" width="32" height="16" fill="#fff4d6"/><path d="M20 40h3M25 40h2M29 40h4M35 40h2M39 40h5M20 46h6M28 46h3M33 46h8" stroke="#6a3b00" stroke-width="2"/></svg></li>
+    </ul>
+  </header></div></div></section>
+    <section class="egy-squadra"><h2>Squadra 2</h2><div class="egy-linea egy-linea-lead"><div class="egy-body"><header class="egy-station" aria-label="Counting station">
+    <div>
+      <p class="badge">Must install</p>
+      <h3>Counting station</h3>
+      <ul class="egy-list">
+        <li>all-in-one computer</li>
+        <li>barcode reader</li>
+        <li>weighting scale</li>
+        <li>barcode printer</li>
+      </ul>
+    </div>
+    <ul class="egy-icons">
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="8" width="36" height="26" rx="3" fill="#6a3b00"/><rect x="10" y="12" width="28" height="16" rx="1" fill="#fff4d6"/><rect x="20" y="34" width="8" height="6" fill="#8a4e10"/><rect x="12" y="40" width="24" height="4" rx="1" fill="#6a3b00"/><rect x="46" y="36" width="10" height="16" rx="5" fill="#8a4e10"/><path d="M51 36v8" stroke="#fff4d6" stroke-width="1.5"/><path d="M36 42h10" fill="none" stroke="#6a3b00" stroke-width="2" stroke-linecap="round"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="18" width="28" height="18" rx="3" fill="#6a3b00"/><path d="M36 24h12l6 6v10H36z" fill="#8a4e10"/><path d="M14 42v8M22 42v8M30 42v8" stroke="#6a3b00" stroke-width="3" stroke-linecap="round"/><path d="M18 24h4M24 24h2M28 24h3" stroke="#fff4d6" stroke-width="2"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="40" width="44" height="8" rx="2" fill="#6a3b00"/><rect x="28" y="22" width="8" height="18" fill="#8a4e10"/><ellipse cx="32" cy="20" rx="16" ry="6" fill="#6a3b00"/><circle cx="32" cy="20" r="3" fill="#fff4d6"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="14" width="44" height="28" rx="3" fill="#6a3b00"/><rect x="16" y="34" width="32" height="16" fill="#fff4d6"/><path d="M20 40h3M25 40h2M29 40h4M35 40h2M39 40h5M20 46h6M28 46h3M33 46h8" stroke="#6a3b00" stroke-width="2"/></svg></li>
+    </ul>
+  </header><div class="egy-stack"><div class="egy-row"><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0029</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0030</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0031</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0032</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0033</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0034</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0035</span></div></div><div class="egy-row"><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0036</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0037</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0038</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0039</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0040</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0041</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0042</span></div></div></div><p class="egy-linea-label">LINEA 3</p></div></div><div class="egy-linea egy-linea-lead"><div class="egy-body"><header class="egy-station" aria-label="Counting station">
+    <div>
+      <p class="badge">Must install</p>
+      <h3>Counting station</h3>
+      <ul class="egy-list">
+        <li>all-in-one computer</li>
+        <li>barcode reader</li>
+        <li>weighting scale</li>
+        <li>barcode printer</li>
+      </ul>
+    </div>
+    <ul class="egy-icons">
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="8" width="36" height="26" rx="3" fill="#6a3b00"/><rect x="10" y="12" width="28" height="16" rx="1" fill="#fff4d6"/><rect x="20" y="34" width="8" height="6" fill="#8a4e10"/><rect x="12" y="40" width="24" height="4" rx="1" fill="#6a3b00"/><rect x="46" y="36" width="10" height="16" rx="5" fill="#8a4e10"/><path d="M51 36v8" stroke="#fff4d6" stroke-width="1.5"/><path d="M36 42h10" fill="none" stroke="#6a3b00" stroke-width="2" stroke-linecap="round"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="18" width="28" height="18" rx="3" fill="#6a3b00"/><path d="M36 24h12l6 6v10H36z" fill="#8a4e10"/><path d="M14 42v8M22 42v8M30 42v8" stroke="#6a3b00" stroke-width="3" stroke-linecap="round"/><path d="M18 24h4M24 24h2M28 24h3" stroke="#fff4d6" stroke-width="2"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="40" width="44" height="8" rx="2" fill="#6a3b00"/><rect x="28" y="22" width="8" height="18" fill="#8a4e10"/><ellipse cx="32" cy="20" rx="16" ry="6" fill="#6a3b00"/><circle cx="32" cy="20" r="3" fill="#fff4d6"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="14" width="44" height="28" rx="3" fill="#6a3b00"/><rect x="16" y="34" width="32" height="16" fill="#fff4d6"/><path d="M20 40h3M25 40h2M29 40h4M35 40h2M39 40h5M20 46h6M28 46h3M33 46h8" stroke="#6a3b00" stroke-width="2"/></svg></li>
+    </ul>
+  </header><div class="egy-stack"><div class="egy-row"><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0043</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0044</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0045</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0046</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0047</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0048</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0049</span></div></div><div class="egy-row"><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0050</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0051</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0052</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0053</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0054</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0055</span></div><div class="egy-slot"><article class="egy-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
+  <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
+  <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
+  <rect x="2" y="22" width="60" height="4" fill="#24312b"/>
+  <rect x="24" y="16" width="18" height="12" rx="1" fill="#1f4d3a"/>
+  <rect x="2" y="30" width="60" height="12" rx="1" fill="#3d5c4c"/>
+  <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
+  <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
+  <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
+</svg></article><span class="egy-num">0056</span></div></div></div><p class="egy-linea-label">LINEA 4</p></div></div></section>
+  </div>
+</section>
+<aside class="egy-hardware" aria-label="Hardware">
+  <h2 class="egy-hardware-title">Hardware List</h2>
+  <p>Line 1: 14 tablets, 10 inch.</p>
+  <p>Line 2: 14 tablets, 10 inch.</p>
+  <p>Line 3: 14 tablets, 10 inch.</p>
+  <p>Line 4: 14 tablets, 10 inch.</p>
+  <ul>
+    <li class="egy-hardware-bold">4 all-in-one computers</li>
+    <li class="egy-hardware-bold">4 barcode readers</li>
+    <li class="egy-hardware-bold">4 weighting scales</li>
+    <li class="egy-hardware-bold">4 barcode printers</li>
+    <li class="egy-hardware-bold">1 LCD big screen TV</li>
+    <li class="egy-hardware-bold">1 manual portable barcode scanner</li>
+    <li class="egy-hardware-bold">56 tablets support</li>
+    <li class="egy-hardware-bold">56 tablets</li>
+  </ul>
+</aside>
+</div>
+</body>
+</html>
