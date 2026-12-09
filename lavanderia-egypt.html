@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lavanderia Emiroglio Egypt</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+.lav-page .lav-layout {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 1.6rem;
+  width: max-content;
+  max-width: 100%;
+  margin: 0 auto 1.6rem;
+}
+.lav-page .lav-board {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  width: max-content;
+  max-width: 100%;
+  margin: 0;
+  padding: 1.25rem 1.4rem 1.5rem;
+  background: #e7efe9;
+  border-radius: 16px;
+}
+.lav-page .lav-hardware {
+  margin: 0.2rem 0 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  color: var(--ink);
+  overflow: visible;
+}
+.lav-page .lav-hardware-title {
+  margin: 0 0 0.55rem;
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+.lav-page .lav-hardware li {
+  margin: 0 0 0.35rem;
+  font-size: 0.92rem;
+  line-height: 1.35;
+  font-weight: 400;
+}
+.lav-page .lav-hardware ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border: 0;
+  background: none;
+}
+.lav-page .lav-line {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
+}
+.lav-page .lav-line-label {
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: var(--accent);
+}
+.lav-page .lav-row {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 1rem;
+  background-image: none;
+}
+.lav-page .lav-slot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+}
+.lav-page .lav-machine {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.75rem;
+  height: 3.75rem;
+  margin: 0;
+  padding: 0.28rem;
+  background: #ffe14a;
+  border: 1px solid #b7c7be;
+  border-radius: 0;
+  overflow: hidden;
+}
+.lav-page .lav-machine svg {
+  width: 2.4rem;
+  height: 2.4rem;
+}
+.lav-page .lav-num {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+}
+.lav-page .lav-heading {
+  margin: 0;
+  font-size: 1.35rem;
+  line-height: 1.35;
+}
+.lav-page .lav-station {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.28rem;
+  width: 11rem;
+  height: 11rem;
+  margin: 0;
+  padding: 0.45rem 0.5rem;
+  overflow: hidden;
+  position: relative;
+  text-align: center;
+  background: #fff;
+  background-image: none;
+  color: var(--station-ink);
+  border: 3px solid #d40000;
+  border-radius: 14px;
+  box-shadow: none;
+}
+.lav-page .lav-station .badge {
+  position: absolute;
+  top: 0.22rem;
+  right: 0.32rem;
+  z-index: 1;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #d40000;
+  font-size: 0.58rem;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+.lav-page .lav-station h2 {
+  margin: 0;
+  font-size: 0.78rem;
+}
+.lav-page .lav-list {
+  margin: 0;
+  padding: 0 0 0 0.95rem;
+  text-align: left;
+  font-size: 0.52rem;
+  line-height: 1.25;
+}
+.lav-page .lav-icons {
+  display: flex;
+  justify-content: center;
+  gap: 0.12rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.lav-page .lav-icons li { width: 2rem; }
+.lav-page .lav-icons svg {
+  width: 1.55rem;
+  height: 1.55rem;
+  display: block;
+}
+.lav-page .page-head {
+  align-items: flex-start;
+}
+.lav-page .page-back {
+  display: block;
+  margin-top: 0.35rem;
+}
+@media (max-width: 430px) {
+  .lav-page .lav-row {
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 12rem;
+  }
+}
+@media (max-width: 390px) {
+  .lav-page .lav-row {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+</style>
+</head>
+<body class="lav-page">
+<header class="top page-head">
+  <div>
+    <h1 class="lav-heading">Lavanderia Emiroglio Egypt</h1>
+    <a class="page-back" href="index.html">Back</a>
+  </div>
+  <a href="index.html">All departments</a>
+</header>
+<nav class="nav"><a href="rimaglio.html">Rimaglio Emiroglio Bulgaria</a> <a href="confezione.html">Confezione Emiroglio Bulgaria</a> <a href="lavanderia.html">Lavanderia Emiroglio Bulgaria</a></nav>
+<div class="lav-layout">
+<section class="lav-board" aria-label="Lavanderia production flow">
+  <div class="lav-line">
+    <p class="lav-line-label">Line 1</p>
+    <div class="lav-row">
+<div class="lav-slot"><article class="lav-machine"><svg class="lav-shape" viewBox="0 0 64 64" aria-hidden="true">
+  <rect x="12" y="6" width="40" height="52" rx="3" fill="#1f4d3a"/>
+  <rect x="16" y="10" width="32" height="8" rx="1" fill="#24312b"/>
+  <circle cx="22" cy="14" r="1.5" fill="#ffe14a"/>
+  <circle cx="28" cy="14" r="1.5" fill="#e7efe9"/>
+  <circle cx="34" cy="14" r="1.5" fill="#e7efe9"/>
+  <circle cx="32" cy="38" r="14" fill="#24312b"/>
+  <circle cx="32" cy="38" r="10" fill="#e7efe9"/>
+  <circle cx="32" cy="38" r="3" fill="#1f4d3a"/>
+</svg></article><span class="lav-num">1</span></div>
+<div class="lav-slot"><article class="lav-machine"><svg class="lav-shape" viewBox="0 0 64 64" aria-hidden="true">
+  <rect x="12" y="6" width="40" height="52" rx="3" fill="#1f4d3a"/>
+  <rect x="16" y="10" width="32" height="8" rx="1" fill="#24312b"/>
+  <circle cx="22" cy="14" r="1.5" fill="#ffe14a"/>
+  <circle cx="28" cy="14" r="1.5" fill="#e7efe9"/>
+  <circle cx="34" cy="14" r="1.5" fill="#e7efe9"/>
+  <circle cx="32" cy="38" r="14" fill="#24312b"/>
+  <circle cx="32" cy="38" r="10" fill="#e7efe9"/>
+  <circle cx="32" cy="38" r="3" fill="#1f4d3a"/>
+</svg></article><span class="lav-num">2</span></div>
+<div class="lav-slot"><article class="lav-machine"><svg class="lav-shape" viewBox="0 0 64 64" aria-hidden="true">
+  <rect x="12" y="6" width="40" height="52" rx="3" fill="#1f4d3a"/>
+  <rect x="16" y="10" width="32" height="8" rx="1" fill="#24312b"/>
+  <circle cx="22" cy="14" r="1.5" fill="#ffe14a"/>
+  <circle cx="28" cy="14" r="1.5" fill="#e7efe9"/>
+  <circle cx="34" cy="14" r="1.5" fill="#e7efe9"/>
+  <circle cx="32" cy="38" r="14" fill="#24312b"/>
+  <circle cx="32" cy="38" r="10" fill="#e7efe9"/>
+  <circle cx="32" cy="38" r="3" fill="#1f4d3a"/>
+</svg></article><span class="lav-num">3</span></div>
+    </div>
+  </div>
+  <header class="lav-station">
+    <div>
+      <p class="badge">Must install</p>
+      <h2>Counting station</h2>
+      <ul class="lav-list">
+        <li>all-in-one computer</li>
+        <li>barcode reader</li>
+        <li>weighting scale</li>
+        <li>barcode printer</li>
+      </ul>
+    </div>
+    <ul class="lav-icons">
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="8" width="36" height="26" rx="3" fill="#6a3b00"/><rect x="10" y="12" width="28" height="16" rx="1" fill="#fff4d6"/><rect x="20" y="34" width="8" height="6" fill="#8a4e10"/><rect x="12" y="40" width="24" height="4" rx="1" fill="#6a3b00"/><rect x="46" y="36" width="10" height="16" rx="5" fill="#8a4e10"/><path d="M51 36v8" stroke="#fff4d6" stroke-width="1.5"/><path d="M36 42h10" fill="none" stroke="#6a3b00" stroke-width="2" stroke-linecap="round"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="18" width="28" height="18" rx="3" fill="#6a3b00"/><path d="M36 24h12l6 6v10H36z" fill="#8a4e10"/><path d="M14 42v8M22 42v8M30 42v8" stroke="#6a3b00" stroke-width="3" stroke-linecap="round"/><path d="M18 24h4M24 24h2M28 24h3" stroke="#fff4d6" stroke-width="2"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="40" width="44" height="8" rx="2" fill="#6a3b00"/><rect x="28" y="22" width="8" height="18" fill="#8a4e10"/><ellipse cx="32" cy="20" rx="16" ry="6" fill="#6a3b00"/><circle cx="32" cy="20" r="3" fill="#fff4d6"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="14" width="44" height="28" rx="3" fill="#6a3b00"/><rect x="16" y="34" width="32" height="16" fill="#fff4d6"/><path d="M20 40h3M25 40h2M29 40h4M35 40h2M39 40h5M20 46h6M28 46h3M33 46h8" stroke="#6a3b00" stroke-width="2"/></svg></li>
+    </ul>
+  </header>
+</section>
+<aside class="lav-hardware" aria-label="Hardware">
+  <h2 class="lav-hardware-title">Hardware List</h2>
+  <ul>
+    <li>1 all-in-one computer</li>
+    <li>1 barcode reader</li>
+    <li>1 weighing scale</li>
+    <li>1 barcode printer</li>
+  </ul>
+</aside>
+</div>
+</body>
+</html>

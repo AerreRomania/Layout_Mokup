@@ -6,6 +6,49 @@
 <title>Rimaglio Emiroglio Bulgaria</title>
 <link rel="stylesheet" href="styles.css">
 <style>
+.rimaglio-page .rim-layout {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 1.6rem;
+  width: max-content;
+  max-width: 100%;
+  margin: 0 auto 1.6rem;
+}
+.rimaglio-page .rim-board {
+  width: max-content;
+  max-width: 100%;
+  margin: 0;
+}
+.rimaglio-page .rim-hardware {
+  margin: 0.2rem 0 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  color: var(--ink);
+  overflow: visible;
+}
+.rimaglio-page .rim-hardware-title {
+  margin: 0 0 0.55rem;
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+.rimaglio-page .rim-hardware li {
+  margin: 0 0 0.35rem;
+  font-size: 0.92rem;
+  line-height: 1.35;
+  font-weight: 400;
+}
+.rimaglio-page .rim-hardware ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border: 0;
+  background: none;
+}
 .rimaglio-page .rim-station {
   position: relative;
   width: 11rem;
@@ -107,6 +150,7 @@
   <a href="index.html">All departments</a>
 </header>
 <nav class="nav"><a href="rimaglio.html">Rimaglio Emiroglio Bulgaria</a> <a href="confezione-sartoria.html">Confezione Emiroglio Bulgaria</a> <a href="lavanderia.html">Lavanderia Emiroglio Bulgaria</a></nav>
+<div class="rim-layout">
 <section class="rim-board" aria-label="Rimaglio production flow">
   <header class="rim-station">
     <div>
@@ -487,5 +531,16 @@
 </div></div>
   </div>
 </section>
+<aside class="rim-hardware" aria-label="Hardware">
+  <h2 class="rim-hardware-title">Hardware List</h2>
+  <ul>
+    <li>1 all-in-one computer</li>
+    <li>1 barcode reader</li>
+    <li>1 weighing scale</li>
+    <li>1 barcode printer</li>
+    <li>20 tablets, 7 inch</li>
+  </ul>
+</aside>
+</div>
 </body>
 </html>

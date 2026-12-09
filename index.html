@@ -33,6 +33,7 @@
 .egypt-index .index-list {
   padding-left: 0;
   padding-right: 0;
+  padding-bottom: 0;
   gap: 0.8rem;
 }
 .egypt-list {
@@ -122,15 +123,56 @@
   height: auto;
   min-height: 4.686rem;
 }
+.hardware-split {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.4rem;
+  margin-top: 2.4rem;
+  padding: 0 1.4rem 1.4rem;
+}
+.hardware-split .country-hardware {
+  flex: 0 1 40rem;
+  min-width: 0;
+  margin: 0;
+  padding: 1.05rem 1.1rem 0.7rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.country-hardware h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.05rem;
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--ink);
+}
+.country-hardware ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.country-hardware li {
+  margin: 0 0 0.42rem;
+  font-size: 0.95rem;
+  font-weight: 450;
+  line-height: 1.4;
+  color: var(--ink);
+}
 @media (max-width: 430px) {
   .index-split {
     flex-direction: column;
     gap: 1.6rem;
   }
   .bulgaria-index,
-  .egypt-index {
+  .egypt-index,
+  .hardware-split .country-hardware {
     flex: 1 1 auto;
     width: 100%;
+  }
+  .hardware-split {
+    flex-direction: column;
+    gap: 1.6rem;
+    margin-top: 2.4rem;
   }
   .bulgaria-index .index-list > a,
   .bulgaria-index .index-list > span,
@@ -146,19 +188,50 @@
 <section class="bulgaria-index">
   <h1>Layout Emiroglio Bulgaria</h1>
   <p>Open a department to see the production flow and the counting station at the end of the lines.</p>
-  <nav class="index-list"><a href="tessitura.html">Tessitura Emiroglio Bulgaria<span>8 lines × 10 machines, 80 machines in four squadre</span></a><a href="rimaglio.html"><span class="must-title"><span class="must-name">Rimaglio Emiroglio Bulgaria</span><span class="must-label">Must install</span><span class="must-count">4 lines × 10 linking machines, one counting station</span></span></a><a href="confezione-sartoria.html"><span class="must-title"><span class="must-name">Confezione Emiroglio Bulgaria</span><span class="must-label">Must install</span><span class="must-count">5 lines × 10 machines, stations between lines 1–2 and 4–5</span></span></a><span>Sartoria Emiroglio Bulgaria</span><a href="lavanderia.html"><span class="must-title"><span class="must-name">Lavanderia Emiroglio Bulgaria</span><span class="must-label">Must install</span><span class="must-count">1 line × 3 laundry machines, one counting station</span></span></a><a href="stirreria.html"><span class="must-title"><span class="must-name">Piego</span><span class="must-label">Must install</span><span class="must-count">Piego 1, Piego 2, Piego 3, Piego 4, Piego 5, Piego 6</span></span></a></nav>
+  <nav class="index-list"><a href="tessitura.html">Tessitura Emiroglio Bulgaria<span>8 lines × 10 machines, 80 machines in four squadre</span></a><a href="rimaglio.html"><span class="must-title"><span class="must-name">Rimaglio Emiroglio Bulgaria</span><span class="must-label">Must install</span><span class="must-count">4 lines × 10 linking machines, one counting station</span></span></a><a href="confezione-sartoria.html"><span class="must-title"><span class="must-name">Confezione Emiroglio Bulgaria</span><span class="must-label">Must install</span><span class="must-count">5 lines × 10 machines, stations between lines 1–2 and 4–5</span></span></a><span>Sartoria Emiroglio Bulgaria</span><a href="lavanderia.html"><span class="must-title"><span class="must-name">Lavanderia Emiroglio Bulgaria</span><span class="must-label">Must install</span><span class="must-count">1 line × 3 laundry machines, one counting station</span></span></a><a href="stirreria.html"><span class="must-title"><span class="must-name">Stireria Emiroglio Bulgaria</span><span class="must-label">Must install</span><span class="must-count">Piego 1, Piego 2, Piego 3, Piego 4, Piego 5, Piego 6</span></span></a></nav>
 </section>
 <section class="egypt-index" aria-label="Layout Emiroglio Egypt">
   <h2>Layout Emiroglio Egypt</h2>
   <p>Open a department to see the production flow and counting station at the end of the lines like you did for Bulgaria.</p>
   <ul class="index-list egypt-list">
     <li><a href="tessitura-egypt.html"><span class="must-title"><span class="must-name">Tessitura Emiroglio Egypt</span><span class="must-label">Must install</span><span class="must-count">4 lines × 14 machines, 56 machines</span></span></a></li>
-    <li><a href="confezione-egypt.html">Confezione Emiroglio Egypt<span>12 lines in two bands, one counting station per line</span></a></li>
+    <li><a href="confezione-egypt.html"><span class="must-title"><span class="must-name">Confezione Emiroglio Egypt</span><span class="must-label">Must install</span><span class="must-count">12 lines per 14 person</span></span></a></li>
     <li>Sartoria Emiroglio Egypt</li>
-    <li>Lavanderia Emiroglio Egypt</li>
-    <li>Stirreria Emiroglio Egypt</li>
+    <li><a href="lavanderia-egypt.html"><span class="must-title"><span class="must-name">Lavanderia Emiroglio Egypt</span><span class="must-label">Must install</span><span class="must-count">1 line × 3 laundry machines, one counting station</span></span></a></li>
+    <li><a href="stirreria-egypt.html"><span class="must-title"><span class="must-name">Stirreria Emiroglio Egypt</span><span class="must-label">Must install</span><span class="must-count">6 lines per 11 persons</span></span></a></li>
   </ul>
 </section>
+</div>
+<div class="hardware-split">
+  <div class="country-hardware">
+    <h2>Bulgaria Total Hardware</h2>
+    <ul>
+      <li>11 all-in-one computers</li>
+      <li>17 barcode readers</li>
+      <li>11 weighing scales</li>
+      <li>11 barcode printers</li>
+      <li>1 big screen TV</li>
+      <li>1 manual portable barcode scanner</li>
+      <li>156 tablets, 10 inch</li>
+      <li>20 tablets, 7 inch</li>
+      <li>76 tablets support</li>
+    </ul>
+  </div>
+  <div class="country-hardware">
+    <h2>Egypt Total Hardware</h2>
+    <ul>
+      <li>25 all-in-one computers</li>
+      <li>12 efficiency small screen</li>
+      <li>43 barcode readers</li>
+      <li>25 weighing scales</li>
+      <li>25 barcode printers</li>
+      <li>5 big screen TVs</li>
+      <li>2 manual portable barcode scanners</li>
+      <li>168 tablets, 10 inch</li>
+      <li>234 tablets, 7 inch</li>
+      <li>402 tablets support</li>
+    </ul>
+  </div>
 </div>
 </body>
 </html>

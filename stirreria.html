@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Piego</title>
+<title>Stireria Emiroglio Bulgaria</title>
 <link rel="stylesheet" href="styles.css">
 <style>
 .stirreria-page .page-head {
@@ -13,13 +13,52 @@
   display: block;
   margin-top: 0.35rem;
 }
-.stirreria-page .sti-board {
-  width: min(96vw, 92rem);
+.stirreria-page .sti-layout {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 1.6rem;
+  width: max-content;
+  max-width: 100%;
   margin: 0 auto 1.6rem;
+}
+.stirreria-page .sti-board {
+  width: max-content;
+  max-width: 100%;
+  margin: 0;
   padding: 1.4rem 1.2rem;
   background: #e7efe9;
   border-radius: 16px;
   overflow-x: auto;
+}
+.stirreria-page .sti-hardware {
+  margin: 0.2rem 0 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  color: var(--ink);
+  overflow: visible;
+}
+.stirreria-page .sti-hardware-title {
+  margin: 0 0 0.55rem;
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+.stirreria-page .sti-hardware li {
+  margin: 0 0 0.35rem;
+  font-size: 0.92rem;
+  line-height: 1.35;
+  font-weight: 400;
+}
+.stirreria-page .sti-hardware ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border: 0;
+  background: none;
 }
 .stirreria-page .sti-row {
   display: flex;
@@ -123,12 +162,13 @@
 <body class="stirreria-page">
 <header class="top page-head">
   <div>
-    <h1>Piego</h1>
+    <h1>Stireria Emiroglio Bulgaria</h1>
     <a class="page-back" href="index.html">Back</a>
   </div>
   <a href="index.html">All departments</a>
 </header>
-<section class="sti-board" aria-label="Piego">
+<div class="sti-layout">
+<section class="sti-board" aria-label="Stireria Emiroglio Bulgaria">
   <div class="sti-row">
     <div class="sti-slot"><p class="sti-label">Piego 1</p><article class="sti-rect" aria-label="Piego 1"><p class="badge">Must install</p><div class="sti-icons"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="4" width="32" height="56" rx="4" fill="#1f4d3a"/><rect x="20" y="10" width="24" height="36" fill="#e7efe9"/><circle cx="32" cy="53" r="2.2" fill="#e7efe9"/></svg><span class="sti-join" aria-hidden="true"></span><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="8" width="46" height="18" rx="3" fill="#1f4d3a"/><rect x="8" y="12" width="24" height="10" fill="#e7efe9"/><path d="M10 15h5M17 15h2M21 15h7" stroke="#3d5c4c" stroke-width="1.6"/><path d="M22 26h12l8 30H28z" fill="#3d5c4c"/></svg></div></article></div>
     <div class="sti-slot"><p class="sti-label">Piego 2</p><article class="sti-rect" aria-label="Piego 2"><p class="badge">Must install</p><div class="sti-icons"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="4" width="32" height="56" rx="4" fill="#1f4d3a"/><rect x="20" y="10" width="24" height="36" fill="#e7efe9"/><circle cx="32" cy="53" r="2.2" fill="#e7efe9"/></svg><span class="sti-join" aria-hidden="true"></span><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="8" width="46" height="18" rx="3" fill="#1f4d3a"/><rect x="8" y="12" width="24" height="10" fill="#e7efe9"/><path d="M10 15h5M17 15h2M21 15h7" stroke="#3d5c4c" stroke-width="1.6"/><path d="M22 26h12l8 30H28z" fill="#3d5c4c"/></svg></div></article></div>
@@ -138,5 +178,14 @@
     <div class="sti-slot"><p class="sti-label">Piego 6</p><article class="sti-rect" aria-label="Piego 6"><p class="badge">Must install</p><div class="sti-icons"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="4" width="32" height="56" rx="4" fill="#1f4d3a"/><rect x="20" y="10" width="24" height="36" fill="#e7efe9"/><circle cx="32" cy="53" r="2.2" fill="#e7efe9"/></svg><span class="sti-join" aria-hidden="true"></span><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="8" width="46" height="18" rx="3" fill="#1f4d3a"/><rect x="8" y="12" width="24" height="10" fill="#e7efe9"/><path d="M10 15h5M17 15h2M21 15h7" stroke="#3d5c4c" stroke-width="1.6"/><path d="M22 26h12l8 30H28z" fill="#3d5c4c"/></svg></div></article></div>
   </div>
 </section>
+<aside class="sti-hardware" aria-label="Hardware">
+  <h2 class="sti-hardware-title">Hardware List</h2>
+  <ul>
+    <li>6 barcode readers</li>
+    <li>6 tablets, 10 inch</li>
+    <li>6 tablets support</li>
+  </ul>
+</aside>
+</div>
 </body>
 </html>

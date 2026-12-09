@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stirreria Emiroglio Egypt</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+.se-page .page-head {
+  align-items: flex-start;
+}
+.se-page .page-back {
+  display: block;
+  margin-top: 0.35rem;
+}
+.se-page .se-layout {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 1.6rem;
+  width: max-content;
+  max-width: 100%;
+  margin: 0 auto 1.6rem;
+}
+.se-page .se-board {
+  width: max-content;
+  max-width: 100%;
+  margin: 0;
+  padding: 1.25rem 1.4rem 1.5rem;
+  background: #e7efe9;
+  border-radius: 16px;
+  overflow-x: auto;
+}
+.se-page .se-hardware {
+  margin: 0.2rem 0 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  color: var(--ink);
+  overflow: visible;
+}
+.se-page .se-hardware-title {
+  margin: 0 0 0.55rem;
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+.se-page .se-hardware p,
+.se-page .se-hardware li {
+  margin: 0 0 0.35rem;
+  font-size: 0.92rem;
+  line-height: 1.35;
+}
+.se-page .se-hardware .se-hardware-bold {
+  font-weight: 750;
+}
+.se-page .se-hardware ul {
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+  border: 0;
+  background: none;
+}
+.se-page .se-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  width: max-content;
+}
+.se-page .se-row {
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+}
+.se-page .se-line-label {
+  margin: 0;
+  flex: 0 0 auto;
+  min-width: 3.4rem;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: var(--accent);
+}
+.se-page .se-mugs {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+.se-page .se-machine {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 3.75rem;
+  height: 3.75rem;
+  margin: 0;
+  padding: 0.28rem;
+  background: #ffe14a;
+  border: 1px solid #b7c7be;
+  border-radius: 0;
+  overflow: hidden;
+}
+.se-page .se-machine svg {
+  width: 2.4rem;
+  height: 2.4rem;
+  display: block;
+}
+.se-page .se-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 4.6rem;
+  height: 4.6rem;
+  margin: 0;
+  background: #ffe14a;
+  border: 1px solid #b7c7be;
+  color: #000;
+  font-size: 0.78rem;
+  font-weight: 800;
+  line-height: 1.1;
+  text-align: center;
+}
+.se-page .se-box .se-press {
+  width: 3.15rem;
+  height: 3.15rem;
+  display: block;
+}
+.se-page .se-box.se-slim {
+  width: 1.5rem;
+  height: 5.6rem;
+}
+.se-page .se-stacksq {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 4.6rem;
+  height: 4.6rem;
+  margin: 0;
+  background: #ffe14a;
+  border: 1px solid #b7c7be;
+}
+.se-page .se-stacksq svg {
+  width: 3.4rem;
+  height: 3.4rem;
+  display: block;
+}
+.se-page .se-mark {
+  position: absolute;
+  top: 50%;
+  right: 0.28rem;
+  width: 0.42rem;
+  height: 0.42rem;
+  margin-top: -0.21rem;
+  background: #1f4d3a;
+  border-radius: 1px;
+}
+@media (max-width: 430px) {
+  .se-page .se-board {
+    overflow-x: auto;
+    max-width: 100%;
+  }
+}
+</style>
+</head>
+<body class="se-page">
+<header class="top page-head">
+  <div>
+    <h1>Stirreria Emiroglio Egypt</h1>
+    <a class="page-back" href="index.html">Back</a>
+  </div>
+  <a href="index.html">All departments</a>
+</header>
+<div class="se-layout">
+<section class="se-board" aria-label="Stirreria Egypt">
+  <div class="se-rows">
+    <div class="se-row" aria-label="Row 1">
+      <p class="se-line-label">line 1</p>
+      <div class="se-mugs" aria-label="Three machines">
+        <article class="se-machine" aria-label="Machine"><svg class="cs-shape" viewBox="0 0 64 64" aria-label="Iron"><path fill="#1f4d3a" d="M10 34h36c7 0 12 5 12 10v4H10V34z"/><path fill="#24312b" d="M8 46h50v6H8z"/><path fill="#1f4d3a" d="M20 34c0-11 8-18 18-18h12v7H38c-6 0-10 5-10 11z"/></svg></article>
+        <article class="se-machine" aria-label="Machine"><svg class="cs-shape" viewBox="0 0 64 64" aria-label="Iron"><path fill="#1f4d3a" d="M10 34h36c7 0 12 5 12 10v4H10V34z"/><path fill="#24312b" d="M8 46h50v6H8z"/><path fill="#1f4d3a" d="M20 34c0-11 8-18 18-18h12v7H38c-6 0-10 5-10 11z"/></svg></article>
+        <article class="se-machine" aria-label="Machine"><svg class="cs-shape" viewBox="0 0 64 64" aria-label="Iron"><path fill="#1f4d3a" d="M10 34h36c7 0 12 5 12 10v4H10V34z"/><path fill="#24312b" d="M8 46h50v6H8z"/><path fill="#1f4d3a" d="M20 34c0-11 8-18 18-18h12v7H38c-6 0-10 5-10 11z"/></svg></article>
+      </div>
+      <p class="se-box se-slim" aria-label="Machine"></p>
+      <p class="se-box" aria-label="Ironing press"><svg class="se-press" viewBox="0 0 64 64" aria-hidden="true"><rect x="28" y="8" width="22" height="5" fill="#24312b"/><rect x="44" y="8" width="6" height="22" fill="#24312b"/><rect x="10" y="24" width="42" height="12" rx="2" fill="#1f4d3a"/><rect x="6" y="40" width="52" height="8" rx="1" fill="#24312b"/><rect x="14" y="48" width="6" height="10" fill="#1f4d3a"/><rect x="44" y="48" width="6" height="10" fill="#1f4d3a"/></svg><span class="se-mark" aria-hidden="true"></span></p>
+      <p class="se-box" aria-label="Ironing press"><svg class="se-press" viewBox="0 0 64 64" aria-hidden="true"><rect x="28" y="8" width="22" height="5" fill="#24312b"/><rect x="44" y="8" width="6" height="22" fill="#24312b"/><rect x="10" y="24" width="42" height="12" rx="2" fill="#1f4d3a"/><rect x="6" y="40" width="52" height="8" rx="1" fill="#24312b"/><rect x="14" y="48" width="6" height="10" fill="#1f4d3a"/><rect x="44" y="48" width="6" height="10" fill="#1f4d3a"/></svg><span class="se-mark" aria-hidden="true"></span></p>
+      <p class="se-box se-slim" aria-label="Machine"></p>
+      <p class="se-stacksq" aria-label="Red stack"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="4" width="32" height="14" fill="none" stroke="#1f4d3a" stroke-width="3"/><circle cx="32" cy="32" r="8" fill="none" stroke="#1f4d3a" stroke-width="3"/><rect x="16" y="46" width="32" height="14" fill="none" stroke="#1f4d3a" stroke-width="3"/></svg></p>
+      <p class="se-stacksq" aria-label="Red stack"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="4" width="32" height="14" fill="none" stroke="#1f4d3a" stroke-width="3"/><circle cx="32" cy="32" r="8" fill="none" stroke="#1f4d3a" stroke-width="3"/><rect x="16" y="46" width="32" height="14" fill="none" stroke="#1f4d3a" stroke-width="3"/></svg></p>
+      <p class="se-stacksq" aria-label="Pink E"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke="#1f4d3a" stroke-width="4" stroke-linecap="square" d="M16 14h32M16 50h32M16 14v36"/></svg></p>
+      <p class="se-stacksq" aria-label="Pink E"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke="#1f4d3a" stroke-width="4" stroke-linecap="square" d="M16 14h32M16 50h32M16 14v36"/></svg></p>
+    </div>
+    <div class="se-row" aria-label="Row 2">
+      <p class="se-line-label">line 2</p>
+      <div class="se-mugs" aria-label="Three machines">
+        <article class="se-machine" aria-label="Machine"><svg class="cs-shape" viewBox="0 0 64 64" aria-label="Iron"><path fill="#1f4d3a" d="M10 34h36c7 0 12 5 12 10v4H10V34z"/><path fill="#24312b" d="M8 46h50v6H8z"/><path fill="#1f4d3a" d="M20 34c0-11 8-18 18-18h12v7H38c-6 0-10 5-10 11z"/></svg></article>
+        <article class="se-machine" aria-label="Machine"><svg class="cs-shape" viewBox="0 0 64 64" aria-label="Iron"><path fill="#1f4d3a" d="M10 34h36c7 0 12 5 12 10v4H10V34z"/><path fill="#24312b" d="M8 46h50v6H8z"/><path fill="#1f4d3a" d="M20 34c0-11 8-18 18-18h12v7H38c-6 0-10 5-10 11z"/></svg></article>
+        <article class="se-machine" aria-label="Machine"><svg class="cs-shape" viewBox="0 0 64 64" aria-label="Iron"><path fill="#1f4d3a" d="M10 34h36c7 0 12 5 12 10v4H10V34z"/><path fill="#24312b" d="M8 46h50v6H8z"/><path fill="#1f4d3a" d="M20 34c0-11 8-18 18-18h12v7H38c-6 0-10 5-10 11z"/></svg></article>
+      </div>
+      <p class="se-box se-slim" aria-label="Machine"></p>
+      <p class="se-box" aria-label="Ironing press"><svg class="se-press" viewBox="0 0 64 64" aria-hidden="true"><rect x="28" y="8" width="22" height="5" fill="#24312b"/><rect x="44" y="8" width="6" height="22" fill="#24312b"/><rect x="10" y="24" width="42" height="12" rx="2" fill="#1f4d3a"/><rect x="6" y="40" width="52" height="8" rx="1" fill="#24312b"/><rect x="14" y="48" width="6" height="10" fill="#1f4d3a"/><rect x="44" y="48" width="6" height="10" fill="#1f4d3a"/></svg><span class="se-mark" aria-hidden="true"></span></p>
+      <p class="se-box" aria-label="Ironing press"><svg class="se-press" viewBox="0 0 64 64" aria-hidden="true"><rect x="28" y="8" width="22" height="5" fill="#24312b"/><rect x="44" y="8" width="6" height="22" fill="#24312b"/><rect x="10" y="24" width="42" height="12" rx="2" fill="#1f4d3a"/><rect x="6" y="40" width="52" height="8" rx="1" fill="#24312b"/><rect x="14" y="48" width="6" height="10" fill="#1f4d3a"/><rect x="44" y="48" width="6" height="10" fill="#1f4d3a"/></svg><span class="se-mark" aria-hidden="true"></span></p>
+      <p class="se-box se-slim" aria-label="Machine"></p>
+      <p class="se-stacksq" aria-label="Red stack"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="4" width="32" height="14" fill="none" stroke="#1f4d3a" stroke-width="3"/><circle cx="32" cy="32" r="8" fill="none" stroke="#1f4d3a" stroke-width="3"/><rect x="16" y="46" width="32" height="14" fill="none" stroke="#1f4d3a" stroke-width="3"/></svg></p>
+      <p class="se-stacksq" aria-label="Red stack"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="4" width="32" height="14" fill="none" stroke="#1f4d3a" stroke-width="3"/><circle cx="32" cy="32" r="8" fill="none" stroke="#1f4d3a" stroke-width="3"/><rect x="16" y="46" width="32" height="14" fill="none" stroke="#1f4d3a" stroke-width="3"/></svg></p>
+      <p class="se-stacksq" aria-label="Pink E"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke="#1f4d3a" stroke-width="4" stroke-linecap="square" d="M16 14h32M16 50h32M16 14v36"/></svg></p>
+      <p class="se-stacksq" aria-label="Pink E"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke="#1f4d3a" stroke-width="4" stroke-linecap="square" d="M16 14h32M16 50h32M16 14v36"/></svg></p>
+    </div>
+    <div class="se-row" aria-label="Row 3">
+      <p class="se-line-label">line 3</p>
+      <div class="se-mugs" aria-label="Three machines">
+        <article class="se-machine" aria-label="Machine"><svg class="cs-shape" viewBox="0 0 64 64" aria-label="Iron"><path fill="#1f4d3a" d="M10 34h36c7 0 12 5 12 10v4H10V34z"/><path fill="#24312b" d="M8 46h50v6H8z"/><path fill="#1f4d3a" d="M20 34c0-11 8-18 18-18h12v7H38c-6 0-10 5-10 11z"/></svg></article>
+        <article class="se-machine" aria-label="Machine"><svg class="cs-shape" viewBox="0 0 64 64" aria-label="Iron"><path fill="#1f4d3a" d="M10 34h36c7 0 12 5 12 10v4H10V34z"/><path fill="#24312b" d="M8 46h50v6H8z"/><path fill="#1f4d3a" d="M20 34c0-11 8-18 18-18h12v7H38c-6 0-10 5-10 11z"/></svg></article>
+        <article class="se-machine" aria-label="Machine"><svg class="cs-shape" viewBox="0 0 64 64" aria-label="Iron"><path fill="#1f4d3a" d="M10 34h36c7 0 12 5 12 10v4H10V34z"/><path fill="#24312b" d="M8 46h50v6H8z"/><path fill="#1f4d3a" d="M20 34c0-11 8-18 18-18h12v7H38c-6 0-10 5-10 11z"/></svg></article>
+      </div>
+      <p class="se-box se-slim" aria-label="Machine"></p>
+      <p class="se-box" aria-label="Ironing press"><svg class="se-press" viewBox="0 0 64 64" aria-hidden="true"><rect x="28" y="8" width="22" height="5" fill="#24312b"/><rect x="44" y="8" width="6" height="22" fill="#24312b"/><rect x="10" y="24" width="42" height="12" rx="2" fill="#1f4d3a"/><rect x="6" y="40" width="52" height="8" rx="1" fill="#24312b"/><rect x="14" y="48" width="6" height="10" fill="#1f4d3a"/><rect x="44" y="48" width="6" height="10" fill="#1f4d3a"/></svg><span class="se-mark" aria-hidden="true"></span></p>
+      <p class="se-box" aria-label="Ironing press"><svg class="se-press" viewBox="0 0 64 64" aria-hidden="true"><rect x="28" y="8" width="22" height="5" fill="#24312b"/><rect x="44" y="8" width="6" height="22" fill="#24312b"/><rect x="10" y="24" width="42" height="12" rx="2" fill="#1f4d3a"/><rect x="6" y="40" width="52" height="8" rx="1" fill="#24312b"/><rect x="14" y="48" width="6" height="10" fill="#1f4d3a"/><rect x="44" y="48" width="6" height="10" fill="#1f4d3a"/></svg><span class="se-mark" aria-hidden="true"></span></p>
+      <p class="se-box se-slim" aria-label="Machine"></p>
+      <p class="se-stacksq" aria-label="Red stack"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="4" width="32" height="14" fill="none" stroke="#1f4d3a" stroke-width="3"/><circle cx="32" cy="32" r="8" fill="none" stroke="#1f4d3a" stroke-width="3"/><rect x="16" y="46" width="32" height="14" fill="none" stroke="#1f4d3a" stroke-width="3"/></svg></p>
+      <p class="se-stacksq" aria-label="Red stack"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="4" width="32" height="14" fill="none" stroke="#1f4d3a" stroke-width="3"/><circle cx="32" cy="32" r="8" fill="none" stroke="#1f4d3a" stroke-width="3"/><rect x="16" y="46" width="32" height="14" fill="none" stroke="#1f4d3a" stroke-width="3"/></svg></p>
+      <p class="se-stacksq" aria-label="Pink E"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke="#1f4d3a" stroke-width="4" stroke-linecap="square" d="M16 14h32M16 50h32M16 14v36"/></svg></p>
+      <p class="se-stacksq" aria-label="Pink E"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke="#1f4d3a" stroke-width="4" stroke-linecap="square" d="M16 14h32M16 50h32M16 14v36"/></svg></p>
+    </div>
+    <div class="se-row" aria-label="Row 4">
+      <p class="se-line-label">line 4</p>
+      <div class="se-mugs" aria-label="Three machines">
+        <article class="se-machine" aria-label="Machine"><svg class="cs-shape" viewBox="0 0 64 64" aria-label="Iron"><path fill="#1f4d3a" d="M10 34h36c7 0 12 5 12 10v4H10V34z"/><path fill="#24312b" d="M8 46h50v6H8z"/><path fill="#1f4d3a" d="M20 34c0-11 8-18 18-18h12v7H38c-6 0-10 5-10 11z"/></svg></article>
+        <article class="se-machine" aria-label="Machine"><svg class="cs-shape" viewBox="0 0 64 64" aria-label="Iron"><path fill="#1f4d3a" d="M10 34h36c7 0 12 5 12 10v4H10V34z"/><path fill="#24312b" d="M8 46h50v6H8z"/><path fill="#1f4d3a" d="M20 34c0-11 8-18 18-18h12v7H38c-6 0-10 5-10 11z"/></svg></article>
+        <article class="se-machine" aria-label="Machine"><svg class="cs-shape" viewBox="0 0 64 64" aria-label="Iron"><path fill="#1f4d3a" d="M10 34h36c7 0 12 5 12 10v4H10V34z"/><path fill="#24312b" d="M8 46h50v6H8z"/><path fill="#1f4d3a" d="M20 34c0-11 8-18 18-18h12v7H38c-6 0-10 5-10 11z"/></svg></article>
+      </div>
+      <p class="se-box se-slim" aria-label="Machine"></p>
+      <p class="se-box" aria-label="Ironing press"><svg class="se-press" viewBox="0 0 64 64" aria-hidden="true"><rect x="28" y="8" width="22" height="5" fill="#24312b"/><rect x="44" y="8" width="6" height="22" fill="#24312b"/><rect x="10" y="24" width="42" height="12" rx="2" fill="#1f4d3a"/><rect x="6" y="40" width="52" height="8" rx="1" fill="#24312b"/><rect x="14" y="48" width="6" height="10" fill="#1f4d3a"/><rect x="44" y="48" width="6" height="10" fill="#1f4d3a"/></svg><span class="se-mark" aria-hidden="true"></span></p>
+      <p class="se-box" aria-label="Ironing press"><svg class="se-press" viewBox="0 0 64 64" aria-hidden="true"><rect x="28" y="8" width="22" height="5" fill="#24312b"/><rect x="44" y="8" width="6" height="22" fill="#24312b"/><rect x="10" y="24" width="42" height="12" rx="2" fill="#1f4d3a"/><rect x="6" y="40" width="52" height="8" rx="1" fill="#24312b"/><rect x="14" y="48" width="6" height="10" fill="#1f4d3a"/><rect x="44" y="48" width="6" height="10" fill="#1f4d3a"/></svg><span class="se-mark" aria-hidden="true"></span></p>
+      <p class="se-box se-slim" aria-label="Machine"></p>
+      <p class="se-stacksq" aria-label="Red stack"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="4" width="32" height="14" fill="none" stroke="#1f4d3a" stroke-width="3"/><circle cx="32" cy="32" r="8" fill="none" stroke="#1f4d3a" stroke-width="3"/><rect x="16" y="46" width="32" height="14" fill="none" stroke="#1f4d3a" stroke-width="3"/></svg></p>
+      <p class="se-stacksq" aria-label="Red stack"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="4" width="32" height="14" fill="none" stroke="#1f4d3a" stroke-width="3"/><circle cx="32" cy="32" r="8" fill="none" stroke="#1f4d3a" stroke-width="3"/><rect x="16" y="46" width="32" height="14" fill="none" stroke="#1f4d3a" stroke-width="3"/></svg></p>
+      <p class="se-stacksq" aria-label="Pink E"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke="#1f4d3a" stroke-width="4" stroke-linecap="square" d="M16 14h32M16 50h32M16 14v36"/></svg></p>
+      <p class="se-stacksq" aria-label="Pink E"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke="#1f4d3a" stroke-width="4" stroke-linecap="square" d="M16 14h32M16 50h32M16 14v36"/></svg></p>
+    </div>
+    <div class="se-row" aria-label="Row 5">
+      <p class="se-line-label">line 5</p>
+      <div class="se-mugs" aria-label="Three machines">
+        <article class="se-machine" aria-label="Machine"><svg class="cs-shape" viewBox="0 0 64 64" aria-label="Iron"><path fill="#1f4d3a" d="M10 34h36c7 0 12 5 12 10v4H10V34z"/><path fill="#24312b" d="M8 46h50v6H8z"/><path fill="#1f4d3a" d="M20 34c0-11 8-18 18-18h12v7H38c-6 0-10 5-10 11z"/></svg></article>
+        <article class="se-machine" aria-label="Machine"><svg class="cs-shape" viewBox="0 0 64 64" aria-label="Iron"><path fill="#1f4d3a" d="M10 34h36c7 0 12 5 12 10v4H10V34z"/><path fill="#24312b" d="M8 46h50v6H8z"/><path fill="#1f4d3a" d="M20 34c0-11 8-18 18-18h12v7H38c-6 0-10 5-10 11z"/></svg></article>
+        <article class="se-machine" aria-label="Machine"><svg class="cs-shape" viewBox="0 0 64 64" aria-label="Iron"><path fill="#1f4d3a" d="M10 34h36c7 0 12 5 12 10v4H10V34z"/><path fill="#24312b" d="M8 46h50v6H8z"/><path fill="#1f4d3a" d="M20 34c0-11 8-18 18-18h12v7H38c-6 0-10 5-10 11z"/></svg></article>
+      </div>
+      <p class="se-box se-slim" aria-label="Machine"></p>
+      <p class="se-box" aria-label="Ironing press"><svg class="se-press" viewBox="0 0 64 64" aria-hidden="true"><rect x="28" y="8" width="22" height="5" fill="#24312b"/><rect x="44" y="8" width="6" height="22" fill="#24312b"/><rect x="10" y="24" width="42" height="12" rx="2" fill="#1f4d3a"/><rect x="6" y="40" width="52" height="8" rx="1" fill="#24312b"/><rect x="14" y="48" width="6" height="10" fill="#1f4d3a"/><rect x="44" y="48" width="6" height="10" fill="#1f4d3a"/></svg><span class="se-mark" aria-hidden="true"></span></p>
+      <p class="se-box" aria-label="Ironing press"><svg class="se-press" viewBox="0 0 64 64" aria-hidden="true"><rect x="28" y="8" width="22" height="5" fill="#24312b"/><rect x="44" y="8" width="6" height="22" fill="#24312b"/><rect x="10" y="24" width="42" height="12" rx="2" fill="#1f4d3a"/><rect x="6" y="40" width="52" height="8" rx="1" fill="#24312b"/><rect x="14" y="48" width="6" height="10" fill="#1f4d3a"/><rect x="44" y="48" width="6" height="10" fill="#1f4d3a"/></svg><span class="se-mark" aria-hidden="true"></span></p>
+      <p class="se-box se-slim" aria-label="Machine"></p>
+      <p class="se-stacksq" aria-label="Red stack"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="4" width="32" height="14" fill="none" stroke="#1f4d3a" stroke-width="3"/><circle cx="32" cy="32" r="8" fill="none" stroke="#1f4d3a" stroke-width="3"/><rect x="16" y="46" width="32" height="14" fill="none" stroke="#1f4d3a" stroke-width="3"/></svg></p>
+      <p class="se-stacksq" aria-label="Red stack"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="4" width="32" height="14" fill="none" stroke="#1f4d3a" stroke-width="3"/><circle cx="32" cy="32" r="8" fill="none" stroke="#1f4d3a" stroke-width="3"/><rect x="16" y="46" width="32" height="14" fill="none" stroke="#1f4d3a" stroke-width="3"/></svg></p>
+      <p class="se-stacksq" aria-label="Pink E"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke="#1f4d3a" stroke-width="4" stroke-linecap="square" d="M16 14h32M16 50h32M16 14v36"/></svg></p>
+      <p class="se-stacksq" aria-label="Pink E"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke="#1f4d3a" stroke-width="4" stroke-linecap="square" d="M16 14h32M16 50h32M16 14v36"/></svg></p>
+    </div>
+    <div class="se-row" aria-label="Row 6">
+      <p class="se-line-label">line 6</p>
+      <div class="se-mugs" aria-label="Three machines">
+        <article class="se-machine" aria-label="Machine"><svg class="cs-shape" viewBox="0 0 64 64" aria-label="Iron"><path fill="#1f4d3a" d="M10 34h36c7 0 12 5 12 10v4H10V34z"/><path fill="#24312b" d="M8 46h50v6H8z"/><path fill="#1f4d3a" d="M20 34c0-11 8-18 18-18h12v7H38c-6 0-10 5-10 11z"/></svg></article>
+        <article class="se-machine" aria-label="Machine"><svg class="cs-shape" viewBox="0 0 64 64" aria-label="Iron"><path fill="#1f4d3a" d="M10 34h36c7 0 12 5 12 10v4H10V34z"/><path fill="#24312b" d="M8 46h50v6H8z"/><path fill="#1f4d3a" d="M20 34c0-11 8-18 18-18h12v7H38c-6 0-10 5-10 11z"/></svg></article>
+        <article class="se-machine" aria-label="Machine"><svg class="cs-shape" viewBox="0 0 64 64" aria-label="Iron"><path fill="#1f4d3a" d="M10 34h36c7 0 12 5 12 10v4H10V34z"/><path fill="#24312b" d="M8 46h50v6H8z"/><path fill="#1f4d3a" d="M20 34c0-11 8-18 18-18h12v7H38c-6 0-10 5-10 11z"/></svg></article>
+      </div>
+      <p class="se-box se-slim" aria-label="Machine"></p>
+      <p class="se-box" aria-label="Ironing press"><svg class="se-press" viewBox="0 0 64 64" aria-hidden="true"><rect x="28" y="8" width="22" height="5" fill="#24312b"/><rect x="44" y="8" width="6" height="22" fill="#24312b"/><rect x="10" y="24" width="42" height="12" rx="2" fill="#1f4d3a"/><rect x="6" y="40" width="52" height="8" rx="1" fill="#24312b"/><rect x="14" y="48" width="6" height="10" fill="#1f4d3a"/><rect x="44" y="48" width="6" height="10" fill="#1f4d3a"/></svg><span class="se-mark" aria-hidden="true"></span></p>
+      <p class="se-box" aria-label="Ironing press"><svg class="se-press" viewBox="0 0 64 64" aria-hidden="true"><rect x="28" y="8" width="22" height="5" fill="#24312b"/><rect x="44" y="8" width="6" height="22" fill="#24312b"/><rect x="10" y="24" width="42" height="12" rx="2" fill="#1f4d3a"/><rect x="6" y="40" width="52" height="8" rx="1" fill="#24312b"/><rect x="14" y="48" width="6" height="10" fill="#1f4d3a"/><rect x="44" y="48" width="6" height="10" fill="#1f4d3a"/></svg><span class="se-mark" aria-hidden="true"></span></p>
+      <p class="se-box se-slim" aria-label="Machine"></p>
+      <p class="se-stacksq" aria-label="Red stack"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="4" width="32" height="14" fill="none" stroke="#1f4d3a" stroke-width="3"/><circle cx="32" cy="32" r="8" fill="none" stroke="#1f4d3a" stroke-width="3"/><rect x="16" y="46" width="32" height="14" fill="none" stroke="#1f4d3a" stroke-width="3"/></svg></p>
+      <p class="se-stacksq" aria-label="Red stack"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="4" width="32" height="14" fill="none" stroke="#1f4d3a" stroke-width="3"/><circle cx="32" cy="32" r="8" fill="none" stroke="#1f4d3a" stroke-width="3"/><rect x="16" y="46" width="32" height="14" fill="none" stroke="#1f4d3a" stroke-width="3"/></svg></p>
+      <p class="se-stacksq" aria-label="Pink E"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke="#1f4d3a" stroke-width="4" stroke-linecap="square" d="M16 14h32M16 50h32M16 14v36"/></svg></p>
+      <p class="se-stacksq" aria-label="Pink E"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke="#1f4d3a" stroke-width="4" stroke-linecap="square" d="M16 14h32M16 50h32M16 14v36"/></svg></p>
+    </div>
+  </div>
+</section>
+<aside class="se-hardware" aria-label="Hardware">
+  <h2 class="se-hardware-title">Hardware List</h2>
+  <p>Line 1: 11 tablets, 7 inch.</p>
+  <p>Line 2: 11 tablets, 7 inch.</p>
+  <p>Line 3: 11 tablets, 7 inch.</p>
+  <p>Line 4: 11 tablets, 7 inch.</p>
+  <p>Line 5: 11 tablets, 7 inch.</p>
+  <p>Line 6: 11 tablets, 7 inch.</p>
+  <ul>
+    <li class="se-hardware-bold">18 barcode readers</li>
+    <li class="se-hardware-bold">1 big screen TV</li>
+    <li class="se-hardware-bold">66 tablets support</li>
+    <li class="se-hardware-bold">66 tablets, 7 inch</li>
+  </ul>
+</aside>
+</div>
+</body>
+</html>

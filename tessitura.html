@@ -6,12 +6,59 @@
 <title>Tessitura Emiroglio Bulgaria</title>
 <link rel="stylesheet" href="styles.css">
 <style>
-.tessitura-page .tes-board {
-  width: min(96vw, 92rem);
+.tessitura-page .tes-layout {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 1.6rem;
+  width: max-content;
+  max-width: 100%;
   margin: 0 auto 1.6rem;
+}
+.tessitura-page .tes-board {
+  width: max-content;
+  max-width: 100%;
+  margin: 0;
   padding: 1rem 1.2rem 1.4rem;
   background: #e7efe9;
   border-radius: 16px;
+}
+.tessitura-page .tes-hardware {
+  margin: 0.2rem 0 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  color: var(--ink);
+  overflow: visible;
+}
+.tessitura-page .tes-hardware-title {
+  margin: 0 0 0.55rem;
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+.tessitura-page .tes-hardware p,
+.tessitura-page .tes-hardware li {
+  margin: 0 0 0.35rem;
+  font-size: 0.92rem;
+  line-height: 1.35;
+}
+.tessitura-page .tes-hardware .tes-hardware-total {
+  margin-top: 0.45rem;
+  font-weight: 750;
+  color: var(--ink);
+}
+.tessitura-page .tes-hardware .tes-hardware-bold {
+  font-weight: 750;
+}
+.tessitura-page .tes-hardware ul {
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+  border: 0;
+  background: none;
 }
 .tessitura-page .tes-grid {
   display: grid;
@@ -32,6 +79,9 @@
 }
 .tessitura-page .tes-linea + .tes-linea {
   margin-top: 1.35rem;
+}
+.tessitura-page .tes-linea.tes-blank {
+  visibility: hidden;
 }
 .tessitura-page .tes-linea-label {
   flex: 0 0 4.2rem;
@@ -80,6 +130,69 @@
   color: var(--accent);
   line-height: 1;
 }
+
+.tessitura-page .tes-station {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.224rem;
+  width: 8.8rem;
+  height: 8.8rem;
+  margin: 0;
+  padding: 0.36rem 0.4rem;
+  overflow: hidden;
+  position: relative;
+  text-align: center;
+  background: #fff;
+  background-image: none;
+  color: var(--station-ink);
+  border: 3px solid #d40000;
+  border-radius: 11.2px;
+  box-shadow: none;
+  flex: 0 0 8.8rem;
+}
+.tessitura-page .tes-station .badge {
+  position: absolute;
+  top: 0.176rem;
+  right: 0.256rem;
+  z-index: 1;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #d40000;
+  font-size: 0.464rem;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+.tessitura-page .tes-station h3 {
+  margin: 0;
+  font-size: 0.624rem;
+  font-weight: 750;
+}
+.tessitura-page .tes-list {
+  margin: 0;
+  padding: 0 0 0 0.76rem;
+  text-align: left;
+  font-size: 0.416rem;
+  line-height: 1.25;
+}
+.tessitura-page .tes-icons {
+  display: flex;
+  justify-content: center;
+  gap: 0.096rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.tessitura-page .tes-icons li { width: 1.6rem; }
+.tessitura-page .tes-icons svg {
+  width: 1.24rem;
+  height: 1.24rem;
+  display: block;
+}
 .tessitura-page .page-head {
   align-items: flex-start;
 }
@@ -105,6 +218,7 @@
   </div>
   <a href="index.html">All departments</a>
 </header>
+<div class="tes-layout">
 <section class="tes-board" aria-label="Tessitura production flow">
   <div class="tes-grid">
     <section class="tes-squadra"><h2>Squadra 3</h2><div class="tes-linea"><p class="tes-linea-label">LINEA 6</p><div class="tes-stack"><div class="tes-row"><div class="tes-slot"><article class="tes-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
@@ -207,7 +321,24 @@
   <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
   <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
   <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
-</svg></article><span class="tes-num">0050</span></div></div></div></div><div class="tes-linea"><p class="tes-linea-label">LINEA 5</p><div class="tes-stack"><div class="tes-row"><div class="tes-slot"><article class="tes-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+</svg></article><span class="tes-num">0050</span></div></div></div><header class="tes-station" aria-label="Counting station">
+    <div>
+      <p class="badge">Must install</p>
+      <h3>Counting station</h3>
+      <ul class="tes-list">
+        <li>all-in-one computer</li>
+        <li>barcode reader</li>
+        <li>weighting scale</li>
+        <li>barcode printer</li>
+      </ul>
+    </div>
+    <ul class="tes-icons">
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="8" width="36" height="26" rx="3" fill="#6a3b00"/><rect x="10" y="12" width="28" height="16" rx="1" fill="#fff4d6"/><rect x="20" y="34" width="8" height="6" fill="#8a4e10"/><rect x="12" y="40" width="24" height="4" rx="1" fill="#6a3b00"/><rect x="46" y="36" width="10" height="16" rx="5" fill="#8a4e10"/><path d="M51 36v8" stroke="#fff4d6" stroke-width="1.5"/><path d="M36 42h10" fill="none" stroke="#6a3b00" stroke-width="2" stroke-linecap="round"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="18" width="28" height="18" rx="3" fill="#6a3b00"/><path d="M36 24h12l6 6v10H36z" fill="#8a4e10"/><path d="M14 42v8M22 42v8M30 42v8" stroke="#6a3b00" stroke-width="3" stroke-linecap="round"/><path d="M18 24h4M24 24h2M28 24h3" stroke="#fff4d6" stroke-width="2"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="40" width="44" height="8" rx="2" fill="#6a3b00"/><rect x="28" y="22" width="8" height="18" fill="#8a4e10"/><ellipse cx="32" cy="20" rx="16" ry="6" fill="#6a3b00"/><circle cx="32" cy="20" r="3" fill="#fff4d6"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="14" width="44" height="28" rx="3" fill="#6a3b00"/><rect x="16" y="34" width="32" height="16" fill="#fff4d6"/><path d="M20 40h3M25 40h2M29 40h4M35 40h2M39 40h5M20 46h6M28 46h3M33 46h8" stroke="#6a3b00" stroke-width="2"/></svg></li>
+    </ul>
+  </header></div><div class="tes-linea"><p class="tes-linea-label">LINEA 5</p><div class="tes-stack"><div class="tes-row"><div class="tes-slot"><article class="tes-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
   <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
   <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
   <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
@@ -307,8 +438,42 @@
   <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
   <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
   <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
-</svg></article><span class="tes-num">0055</span></div></div></div></div></section>
-    <section class="tes-squadra"><h2>Squadra 2</h2><div class="tes-linea"><p class="tes-linea-label">LINEA 4</p><div class="tes-stack"><div class="tes-row"><div class="tes-slot"><article class="tes-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+</svg></article><span class="tes-num">0055</span></div></div></div><header class="tes-station" aria-label="Counting station">
+    <div>
+      <p class="badge">Must install</p>
+      <h3>Counting station</h3>
+      <ul class="tes-list">
+        <li>all-in-one computer</li>
+        <li>barcode reader</li>
+        <li>weighting scale</li>
+        <li>barcode printer</li>
+      </ul>
+    </div>
+    <ul class="tes-icons">
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="8" width="36" height="26" rx="3" fill="#6a3b00"/><rect x="10" y="12" width="28" height="16" rx="1" fill="#fff4d6"/><rect x="20" y="34" width="8" height="6" fill="#8a4e10"/><rect x="12" y="40" width="24" height="4" rx="1" fill="#6a3b00"/><rect x="46" y="36" width="10" height="16" rx="5" fill="#8a4e10"/><path d="M51 36v8" stroke="#fff4d6" stroke-width="1.5"/><path d="M36 42h10" fill="none" stroke="#6a3b00" stroke-width="2" stroke-linecap="round"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="18" width="28" height="18" rx="3" fill="#6a3b00"/><path d="M36 24h12l6 6v10H36z" fill="#8a4e10"/><path d="M14 42v8M22 42v8M30 42v8" stroke="#6a3b00" stroke-width="3" stroke-linecap="round"/><path d="M18 24h4M24 24h2M28 24h3" stroke="#fff4d6" stroke-width="2"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="40" width="44" height="8" rx="2" fill="#6a3b00"/><rect x="28" y="22" width="8" height="18" fill="#8a4e10"/><ellipse cx="32" cy="20" rx="16" ry="6" fill="#6a3b00"/><circle cx="32" cy="20" r="3" fill="#fff4d6"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="14" width="44" height="28" rx="3" fill="#6a3b00"/><rect x="16" y="34" width="32" height="16" fill="#fff4d6"/><path d="M20 40h3M25 40h2M29 40h4M35 40h2M39 40h5M20 46h6M28 46h3M33 46h8" stroke="#6a3b00" stroke-width="2"/></svg></li>
+    </ul>
+  </header></div></section>
+    <section class="tes-squadra"><h2>Squadra 2</h2><div class="tes-linea"><p class="tes-linea-label">LINEA 4</p><header class="tes-station" aria-label="Counting station">
+    <div>
+      <p class="badge">Must install</p>
+      <h3>Counting station</h3>
+      <ul class="tes-list">
+        <li>all-in-one computer</li>
+        <li>barcode reader</li>
+        <li>weighting scale</li>
+        <li>barcode printer</li>
+      </ul>
+    </div>
+    <ul class="tes-icons">
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="8" width="36" height="26" rx="3" fill="#6a3b00"/><rect x="10" y="12" width="28" height="16" rx="1" fill="#fff4d6"/><rect x="20" y="34" width="8" height="6" fill="#8a4e10"/><rect x="12" y="40" width="24" height="4" rx="1" fill="#6a3b00"/><rect x="46" y="36" width="10" height="16" rx="5" fill="#8a4e10"/><path d="M51 36v8" stroke="#fff4d6" stroke-width="1.5"/><path d="M36 42h10" fill="none" stroke="#6a3b00" stroke-width="2" stroke-linecap="round"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="18" width="28" height="18" rx="3" fill="#6a3b00"/><path d="M36 24h12l6 6v10H36z" fill="#8a4e10"/><path d="M14 42v8M22 42v8M30 42v8" stroke="#6a3b00" stroke-width="3" stroke-linecap="round"/><path d="M18 24h4M24 24h2M28 24h3" stroke="#fff4d6" stroke-width="2"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="40" width="44" height="8" rx="2" fill="#6a3b00"/><rect x="28" y="22" width="8" height="18" fill="#8a4e10"/><ellipse cx="32" cy="20" rx="16" ry="6" fill="#6a3b00"/><circle cx="32" cy="20" r="3" fill="#fff4d6"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="14" width="44" height="28" rx="3" fill="#6a3b00"/><rect x="16" y="34" width="32" height="16" fill="#fff4d6"/><path d="M20 40h3M25 40h2M29 40h4M35 40h2M39 40h5M20 46h6M28 46h3M33 46h8" stroke="#6a3b00" stroke-width="2"/></svg></li>
+    </ul>
+  </header><div class="tes-stack"><div class="tes-row"><div class="tes-slot"><article class="tes-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
   <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
   <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
   <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
@@ -408,7 +573,24 @@
   <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
   <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
   <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
-</svg></article><span class="tes-num">0035</span></div></div></div></div><div class="tes-linea"><p class="tes-linea-label">LINEA 3</p><div class="tes-stack"><div class="tes-row"><div class="tes-slot"><article class="tes-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+</svg></article><span class="tes-num">0035</span></div></div></div></div><div class="tes-linea"><p class="tes-linea-label">LINEA 3</p><header class="tes-station" aria-label="Counting station">
+    <div>
+      <p class="badge">Must install</p>
+      <h3>Counting station</h3>
+      <ul class="tes-list">
+        <li>all-in-one computer</li>
+        <li>barcode reader</li>
+        <li>weighting scale</li>
+        <li>barcode printer</li>
+      </ul>
+    </div>
+    <ul class="tes-icons">
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="8" width="36" height="26" rx="3" fill="#6a3b00"/><rect x="10" y="12" width="28" height="16" rx="1" fill="#fff4d6"/><rect x="20" y="34" width="8" height="6" fill="#8a4e10"/><rect x="12" y="40" width="24" height="4" rx="1" fill="#6a3b00"/><rect x="46" y="36" width="10" height="16" rx="5" fill="#8a4e10"/><path d="M51 36v8" stroke="#fff4d6" stroke-width="1.5"/><path d="M36 42h10" fill="none" stroke="#6a3b00" stroke-width="2" stroke-linecap="round"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="18" width="28" height="18" rx="3" fill="#6a3b00"/><path d="M36 24h12l6 6v10H36z" fill="#8a4e10"/><path d="M14 42v8M22 42v8M30 42v8" stroke="#6a3b00" stroke-width="3" stroke-linecap="round"/><path d="M18 24h4M24 24h2M28 24h3" stroke="#fff4d6" stroke-width="2"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="40" width="44" height="8" rx="2" fill="#6a3b00"/><rect x="28" y="22" width="8" height="18" fill="#8a4e10"/><ellipse cx="32" cy="20" rx="16" ry="6" fill="#6a3b00"/><circle cx="32" cy="20" r="3" fill="#fff4d6"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="14" width="44" height="28" rx="3" fill="#6a3b00"/><rect x="16" y="34" width="32" height="16" fill="#fff4d6"/><path d="M20 40h3M25 40h2M29 40h4M35 40h2M39 40h5M20 46h6M28 46h3M33 46h8" stroke="#6a3b00" stroke-width="2"/></svg></li>
+    </ul>
+  </header><div class="tes-stack"><div class="tes-row"><div class="tes-slot"><article class="tes-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
   <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
   <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
   <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
@@ -509,7 +691,7 @@
   <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
   <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
 </svg></article><span class="tes-num">0025</span></div></div></div></div></section>
-    <section class="tes-squadra"><h2>Squadra 4</h2><div class="tes-linea"><p class="tes-linea-label">LINEA 8</p><div class="tes-stack"><div class="tes-row"><div class="tes-slot"><article class="tes-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+    <section class="tes-squadra"><h2>Squadra 4</h2><div class="tes-linea tes-blank" aria-hidden="true"><p class="tes-linea-label">LINEA 8</p><div class="tes-stack"><div class="tes-row"><div class="tes-slot"><article class="tes-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
   <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
   <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
   <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
@@ -609,7 +791,24 @@
   <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
   <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
   <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
-</svg></article><span class="tes-num">0080</span></div></div></div></div><div class="tes-linea"><p class="tes-linea-label">LINEA 7</p><div class="tes-stack"><div class="tes-row"><div class="tes-slot"><article class="tes-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+</svg></article><span class="tes-num">0080</span></div></div></div><header class="tes-station" aria-label="Counting station">
+    <div>
+      <p class="badge">Must install</p>
+      <h3>Counting station</h3>
+      <ul class="tes-list">
+        <li>all-in-one computer</li>
+        <li>barcode reader</li>
+        <li>weighting scale</li>
+        <li>barcode printer</li>
+      </ul>
+    </div>
+    <ul class="tes-icons">
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="8" width="36" height="26" rx="3" fill="#6a3b00"/><rect x="10" y="12" width="28" height="16" rx="1" fill="#fff4d6"/><rect x="20" y="34" width="8" height="6" fill="#8a4e10"/><rect x="12" y="40" width="24" height="4" rx="1" fill="#6a3b00"/><rect x="46" y="36" width="10" height="16" rx="5" fill="#8a4e10"/><path d="M51 36v8" stroke="#fff4d6" stroke-width="1.5"/><path d="M36 42h10" fill="none" stroke="#6a3b00" stroke-width="2" stroke-linecap="round"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="18" width="28" height="18" rx="3" fill="#6a3b00"/><path d="M36 24h12l6 6v10H36z" fill="#8a4e10"/><path d="M14 42v8M22 42v8M30 42v8" stroke="#6a3b00" stroke-width="3" stroke-linecap="round"/><path d="M18 24h4M24 24h2M28 24h3" stroke="#fff4d6" stroke-width="2"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="40" width="44" height="8" rx="2" fill="#6a3b00"/><rect x="28" y="22" width="8" height="18" fill="#8a4e10"/><ellipse cx="32" cy="20" rx="16" ry="6" fill="#6a3b00"/><circle cx="32" cy="20" r="3" fill="#fff4d6"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="14" width="44" height="28" rx="3" fill="#6a3b00"/><rect x="16" y="34" width="32" height="16" fill="#fff4d6"/><path d="M20 40h3M25 40h2M29 40h4M35 40h2M39 40h5M20 46h6M28 46h3M33 46h8" stroke="#6a3b00" stroke-width="2"/></svg></li>
+    </ul>
+  </header></div><div class="tes-linea"><p class="tes-linea-label">LINEA 7</p><div class="tes-stack"><div class="tes-row"><div class="tes-slot"><article class="tes-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
   <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
   <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
   <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
@@ -709,8 +908,42 @@
   <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
   <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
   <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
-</svg></article><span class="tes-num">0075</span></div></div></div></div></section>
-    <section class="tes-squadra"><h2>Squadra 1</h2><div class="tes-linea"><p class="tes-linea-label">LINEA 2</p><div class="tes-stack"><div class="tes-row"><div class="tes-slot"><article class="tes-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+</svg></article><span class="tes-num">0075</span></div></div></div><header class="tes-station" aria-label="Counting station">
+    <div>
+      <p class="badge">Must install</p>
+      <h3>Counting station</h3>
+      <ul class="tes-list">
+        <li>all-in-one computer</li>
+        <li>barcode reader</li>
+        <li>weighting scale</li>
+        <li>barcode printer</li>
+      </ul>
+    </div>
+    <ul class="tes-icons">
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="8" width="36" height="26" rx="3" fill="#6a3b00"/><rect x="10" y="12" width="28" height="16" rx="1" fill="#fff4d6"/><rect x="20" y="34" width="8" height="6" fill="#8a4e10"/><rect x="12" y="40" width="24" height="4" rx="1" fill="#6a3b00"/><rect x="46" y="36" width="10" height="16" rx="5" fill="#8a4e10"/><path d="M51 36v8" stroke="#fff4d6" stroke-width="1.5"/><path d="M36 42h10" fill="none" stroke="#6a3b00" stroke-width="2" stroke-linecap="round"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="18" width="28" height="18" rx="3" fill="#6a3b00"/><path d="M36 24h12l6 6v10H36z" fill="#8a4e10"/><path d="M14 42v8M22 42v8M30 42v8" stroke="#6a3b00" stroke-width="3" stroke-linecap="round"/><path d="M18 24h4M24 24h2M28 24h3" stroke="#fff4d6" stroke-width="2"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="40" width="44" height="8" rx="2" fill="#6a3b00"/><rect x="28" y="22" width="8" height="18" fill="#8a4e10"/><ellipse cx="32" cy="20" rx="16" ry="6" fill="#6a3b00"/><circle cx="32" cy="20" r="3" fill="#fff4d6"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="14" width="44" height="28" rx="3" fill="#6a3b00"/><rect x="16" y="34" width="32" height="16" fill="#fff4d6"/><path d="M20 40h3M25 40h2M29 40h4M35 40h2M39 40h5M20 46h6M28 46h3M33 46h8" stroke="#6a3b00" stroke-width="2"/></svg></li>
+    </ul>
+  </header></div></section>
+    <section class="tes-squadra"><h2>Squadra 1</h2><div class="tes-linea"><p class="tes-linea-label">LINEA 2</p><header class="tes-station" aria-label="Counting station">
+    <div>
+      <p class="badge">Must install</p>
+      <h3>Counting station</h3>
+      <ul class="tes-list">
+        <li>all-in-one computer</li>
+        <li>barcode reader</li>
+        <li>weighting scale</li>
+        <li>barcode printer</li>
+      </ul>
+    </div>
+    <ul class="tes-icons">
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="8" width="36" height="26" rx="3" fill="#6a3b00"/><rect x="10" y="12" width="28" height="16" rx="1" fill="#fff4d6"/><rect x="20" y="34" width="8" height="6" fill="#8a4e10"/><rect x="12" y="40" width="24" height="4" rx="1" fill="#6a3b00"/><rect x="46" y="36" width="10" height="16" rx="5" fill="#8a4e10"/><path d="M51 36v8" stroke="#fff4d6" stroke-width="1.5"/><path d="M36 42h10" fill="none" stroke="#6a3b00" stroke-width="2" stroke-linecap="round"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="18" width="28" height="18" rx="3" fill="#6a3b00"/><path d="M36 24h12l6 6v10H36z" fill="#8a4e10"/><path d="M14 42v8M22 42v8M30 42v8" stroke="#6a3b00" stroke-width="3" stroke-linecap="round"/><path d="M18 24h4M24 24h2M28 24h3" stroke="#fff4d6" stroke-width="2"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="40" width="44" height="8" rx="2" fill="#6a3b00"/><rect x="28" y="22" width="8" height="18" fill="#8a4e10"/><ellipse cx="32" cy="20" rx="16" ry="6" fill="#6a3b00"/><circle cx="32" cy="20" r="3" fill="#fff4d6"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="14" width="44" height="28" rx="3" fill="#6a3b00"/><rect x="16" y="34" width="32" height="16" fill="#fff4d6"/><path d="M20 40h3M25 40h2M29 40h4M35 40h2M39 40h5M20 46h6M28 46h3M33 46h8" stroke="#6a3b00" stroke-width="2"/></svg></li>
+    </ul>
+  </header><div class="tes-stack"><div class="tes-row"><div class="tes-slot"><article class="tes-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
   <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
   <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
   <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
@@ -810,7 +1043,24 @@
   <path fill="none" stroke="#24312b" stroke-width="1.2" d="M6 35h52M6 39h52"/>
   <rect x="8" y="42" width="4" height="14" fill="#24312b"/>
   <rect x="52" y="42" width="4" height="14" fill="#24312b"/>
-</svg></article><span class="tes-num">0015</span></div></div></div></div><div class="tes-linea"><p class="tes-linea-label">LINEA 1</p><div class="tes-stack"><div class="tes-row"><div class="tes-slot"><article class="tes-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
+</svg></article><span class="tes-num">0015</span></div></div></div></div><div class="tes-linea"><p class="tes-linea-label">LINEA 1</p><header class="tes-station" aria-label="Counting station">
+    <div>
+      <p class="badge">Must install</p>
+      <h3>Counting station</h3>
+      <ul class="tes-list">
+        <li>all-in-one computer</li>
+        <li>barcode reader</li>
+        <li>weighting scale</li>
+        <li>barcode printer</li>
+      </ul>
+    </div>
+    <ul class="tes-icons">
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="8" width="36" height="26" rx="3" fill="#6a3b00"/><rect x="10" y="12" width="28" height="16" rx="1" fill="#fff4d6"/><rect x="20" y="34" width="8" height="6" fill="#8a4e10"/><rect x="12" y="40" width="24" height="4" rx="1" fill="#6a3b00"/><rect x="46" y="36" width="10" height="16" rx="5" fill="#8a4e10"/><path d="M51 36v8" stroke="#fff4d6" stroke-width="1.5"/><path d="M36 42h10" fill="none" stroke="#6a3b00" stroke-width="2" stroke-linecap="round"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="18" width="28" height="18" rx="3" fill="#6a3b00"/><path d="M36 24h12l6 6v10H36z" fill="#8a4e10"/><path d="M14 42v8M22 42v8M30 42v8" stroke="#6a3b00" stroke-width="3" stroke-linecap="round"/><path d="M18 24h4M24 24h2M28 24h3" stroke="#fff4d6" stroke-width="2"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="40" width="44" height="8" rx="2" fill="#6a3b00"/><rect x="28" y="22" width="8" height="18" fill="#8a4e10"/><ellipse cx="32" cy="20" rx="16" ry="6" fill="#6a3b00"/><circle cx="32" cy="20" r="3" fill="#fff4d6"/></svg></li>
+      <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="14" width="44" height="28" rx="3" fill="#6a3b00"/><rect x="16" y="34" width="32" height="16" fill="#fff4d6"/><path d="M20 40h3M25 40h2M29 40h4M35 40h2M39 40h5M20 46h6M28 46h3M33 46h8" stroke="#6a3b00" stroke-width="2"/></svg></li>
+    </ul>
+  </header><div class="tes-stack"><div class="tes-row"><div class="tes-slot"><article class="tes-machine"><svg viewBox="0 0 64 64" aria-hidden="true">
   <path fill="#1f4d3a" d="M8 6 L14 20 H2 Z"/>
   <path fill="#24312b" d="M22 4 L28 20 H16 Z"/>
   <path fill="#1f4d3a" d="M36 6 L42 20 H30 Z"/>
@@ -913,5 +1163,27 @@
 </svg></article><span class="tes-num">0005</span></div></div></div></div></section>
   </div>
 </section>
+<aside class="tes-hardware" aria-label="Hardware">
+  <h2 class="tes-hardware-title">Hardware List</h2>
+  <p>Line 1: 10 tablets, 10 inch.</p>
+  <p>Line 2: 10 tablets, 10 inch.</p>
+  <p>Line 3: 10 tablets, 10 inch.</p>
+  <p>Line 4: 10 tablets, 10 inch.</p>
+  <p>Line 5: 10 tablets, 10 inch.</p>
+  <p>Line 6: 10 tablets, 10 inch.</p>
+  <p>Line 7: 10 tablets, 10 inch.</p>
+  <p>Line 8: 10 tablets, 10 inch.</p>
+  <ul>
+    <li class="tes-hardware-bold">7 all-in-one computers</li>
+    <li class="tes-hardware-bold">7 barcode readers</li>
+    <li class="tes-hardware-bold">7 weighing scales</li>
+    <li class="tes-hardware-bold">7 barcode printers</li>
+    <li class="tes-hardware-bold">1 big screen TV</li>
+    <li class="tes-hardware-bold">1 manual portable barcode scanner</li>
+    <li class="tes-hardware-bold">70 tablets, 10 inch</li>
+    <li class="tes-hardware-bold">70 tablets support</li>
+  </ul>
+</aside>
+</div>
 </body>
 </html>
